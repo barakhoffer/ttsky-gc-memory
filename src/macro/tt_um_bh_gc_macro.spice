@@ -1,0 +1,1456 @@
+* gain-cell macro 16x56 (896 bits)
+* technology: sky130A
+
+.subckt gc3t wwl wbl rwl rbl vss vnw
+* mw: write transistor, wbl -> sn under wwl control
+Xmw wbl wwl sn vnw sky130_fd_pr__pfet_01v8 w=0.42 l=0.18
+* mr: read transistor, gated by the storage node
+Xmr n_int sn vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=1
+* ms: read select
+Xms rbl rwl n_int vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+.ends
+
+.subckt gc3t_rep wwl wbl rwl rbl vss vnw
+* mw: write transistor, wbl -> sn under wwl control
+Xmw wbl wwl wbl vnw sky130_fd_pr__pfet_01v8 w=0.42 l=0.18
+* mr: read transistor, gated by the storage node
+Xmr n_int wbl vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=1
+* ms: read select
+Xms rbl rwl n_int vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+.ends
+
+.subckt gc_array_16x56_rep_ws_st_rim_wm8 wwl_0 wwl_1 wwl_2 wwl_3 wwl_4 wwl_5 wwl_6 wwl_7 wwl_8 wwl_9 wwl_10 wwl_11 wwl_12 wwl_13 wwl_14 wwl_15 rwl_0 rwl_1 rwl_2 rwl_3 rwl_4 rwl_5 rwl_6 rwl_7 rwl_8 rwl_9 rwl_10 rwl_11 rwl_12 rwl_13 rwl_14 rwl_15 wbl_0 wbl_1 wbl_2 wbl_3 wbl_4 wbl_5 wbl_6 wbl_7 wbl_8 wbl_9 wbl_10 wbl_11 wbl_12 wbl_13 wbl_14 wbl_15 wbl_16 wbl_17 wbl_18 wbl_19 wbl_20 wbl_21 wbl_22 wbl_23 wbl_24 wbl_25 wbl_26 wbl_27 wbl_28 wbl_29 wbl_30 wbl_31 wbl_32 wbl_33 wbl_34 wbl_35 wbl_36 wbl_37 wbl_38 wbl_39 wbl_40 wbl_41 wbl_42 wbl_43 wbl_44 wbl_45 wbl_46 wbl_47 wbl_48 wbl_49 wbl_50 wbl_51 wbl_52 wbl_53 wbl_54 wbl_55 rbl_0 rbl_1 rbl_2 rbl_3 rbl_4 rbl_5 rbl_6 rbl_7 rbl_8 rbl_9 rbl_10 rbl_11 rbl_12 rbl_13 rbl_14 rbl_15 rbl_16 rbl_17 rbl_18 rbl_19 rbl_20 rbl_21 rbl_22 rbl_23 rbl_24 rbl_25 rbl_26 rbl_27 rbl_28 rbl_29 rbl_30 rbl_31 rbl_32 rbl_33 rbl_34 rbl_35 rbl_36 rbl_37 rbl_38 rbl_39 rbl_40 rbl_41 rbl_42 rbl_43 rbl_44 rbl_45 rbl_46 rbl_47 rbl_48 rbl_49 rbl_50 rbl_51 rbl_52 rbl_53 rbl_54 rbl_55 wbl_rep rbl_rep vss vnw
+Xbit_0_0 wwl_0 wbl_0 rwl_0 rbl_0 vss vnw gc3t
+Xbit_0_1 wwl_0 wbl_1 rwl_0 rbl_1 vss vnw gc3t
+Xbit_0_2 wwl_0 wbl_2 rwl_0 rbl_2 vss vnw gc3t
+Xbit_0_3 wwl_0 wbl_3 rwl_0 rbl_3 vss vnw gc3t
+Xbit_0_4 wwl_0 wbl_4 rwl_0 rbl_4 vss vnw gc3t
+Xbit_0_5 wwl_0 wbl_5 rwl_0 rbl_5 vss vnw gc3t
+Xbit_0_6 wwl_0 wbl_6 rwl_0 rbl_6 vss vnw gc3t
+Xbit_0_7 wwl_0 wbl_7 rwl_0 rbl_7 vss vnw gc3t
+Xbit_0_8 wwl_0 wbl_8 rwl_0 rbl_8 vss vnw gc3t
+Xbit_0_9 wwl_0 wbl_9 rwl_0 rbl_9 vss vnw gc3t
+Xbit_0_10 wwl_0 wbl_10 rwl_0 rbl_10 vss vnw gc3t
+Xbit_0_11 wwl_0 wbl_11 rwl_0 rbl_11 vss vnw gc3t
+Xbit_0_12 wwl_0 wbl_12 rwl_0 rbl_12 vss vnw gc3t
+Xbit_0_13 wwl_0 wbl_13 rwl_0 rbl_13 vss vnw gc3t
+Xbit_0_14 wwl_0 wbl_14 rwl_0 rbl_14 vss vnw gc3t
+Xbit_0_15 wwl_0 wbl_15 rwl_0 rbl_15 vss vnw gc3t
+Xbit_0_16 wwl_0 wbl_16 rwl_0 rbl_16 vss vnw gc3t
+Xbit_0_17 wwl_0 wbl_17 rwl_0 rbl_17 vss vnw gc3t
+Xbit_0_18 wwl_0 wbl_18 rwl_0 rbl_18 vss vnw gc3t
+Xbit_0_19 wwl_0 wbl_19 rwl_0 rbl_19 vss vnw gc3t
+Xbit_0_20 wwl_0 wbl_20 rwl_0 rbl_20 vss vnw gc3t
+Xbit_0_21 wwl_0 wbl_21 rwl_0 rbl_21 vss vnw gc3t
+Xbit_0_22 wwl_0 wbl_22 rwl_0 rbl_22 vss vnw gc3t
+Xbit_0_23 wwl_0 wbl_23 rwl_0 rbl_23 vss vnw gc3t
+Xbit_0_24 wwl_0 wbl_24 rwl_0 rbl_24 vss vnw gc3t
+Xbit_0_25 wwl_0 wbl_25 rwl_0 rbl_25 vss vnw gc3t
+Xbit_0_26 wwl_0 wbl_26 rwl_0 rbl_26 vss vnw gc3t
+Xbit_0_27 wwl_0 wbl_27 rwl_0 rbl_27 vss vnw gc3t
+Xbit_0_28 wwl_0 wbl_28 rwl_0 rbl_28 vss vnw gc3t
+Xbit_0_29 wwl_0 wbl_29 rwl_0 rbl_29 vss vnw gc3t
+Xbit_0_30 wwl_0 wbl_30 rwl_0 rbl_30 vss vnw gc3t
+Xbit_0_31 wwl_0 wbl_31 rwl_0 rbl_31 vss vnw gc3t
+Xbit_0_32 wwl_0 wbl_32 rwl_0 rbl_32 vss vnw gc3t
+Xbit_0_33 wwl_0 wbl_33 rwl_0 rbl_33 vss vnw gc3t
+Xbit_0_34 wwl_0 wbl_34 rwl_0 rbl_34 vss vnw gc3t
+Xbit_0_35 wwl_0 wbl_35 rwl_0 rbl_35 vss vnw gc3t
+Xbit_0_36 wwl_0 wbl_36 rwl_0 rbl_36 vss vnw gc3t
+Xbit_0_37 wwl_0 wbl_37 rwl_0 rbl_37 vss vnw gc3t
+Xbit_0_38 wwl_0 wbl_38 rwl_0 rbl_38 vss vnw gc3t
+Xbit_0_39 wwl_0 wbl_39 rwl_0 rbl_39 vss vnw gc3t
+Xbit_0_40 wwl_0 wbl_40 rwl_0 rbl_40 vss vnw gc3t
+Xbit_0_41 wwl_0 wbl_41 rwl_0 rbl_41 vss vnw gc3t
+Xbit_0_42 wwl_0 wbl_42 rwl_0 rbl_42 vss vnw gc3t
+Xbit_0_43 wwl_0 wbl_43 rwl_0 rbl_43 vss vnw gc3t
+Xbit_0_44 wwl_0 wbl_44 rwl_0 rbl_44 vss vnw gc3t
+Xbit_0_45 wwl_0 wbl_45 rwl_0 rbl_45 vss vnw gc3t
+Xbit_0_46 wwl_0 wbl_46 rwl_0 rbl_46 vss vnw gc3t
+Xbit_0_47 wwl_0 wbl_47 rwl_0 rbl_47 vss vnw gc3t
+Xbit_0_48 wwl_0 wbl_48 rwl_0 rbl_48 vss vnw gc3t
+Xbit_0_49 wwl_0 wbl_49 rwl_0 rbl_49 vss vnw gc3t
+Xbit_0_50 wwl_0 wbl_50 rwl_0 rbl_50 vss vnw gc3t
+Xbit_0_51 wwl_0 wbl_51 rwl_0 rbl_51 vss vnw gc3t
+Xbit_0_52 wwl_0 wbl_52 rwl_0 rbl_52 vss vnw gc3t
+Xbit_0_53 wwl_0 wbl_53 rwl_0 rbl_53 vss vnw gc3t
+Xbit_0_54 wwl_0 wbl_54 rwl_0 rbl_54 vss vnw gc3t
+Xbit_0_55 wwl_0 wbl_55 rwl_0 rbl_55 vss vnw gc3t
+Xrep_0 wwl_0 wbl_rep rwl_0 rbl_rep vss vnw gc3t_rep
+Xbit_1_0 wwl_1 wbl_0 rwl_1 rbl_0 vss vnw gc3t
+Xbit_1_1 wwl_1 wbl_1 rwl_1 rbl_1 vss vnw gc3t
+Xbit_1_2 wwl_1 wbl_2 rwl_1 rbl_2 vss vnw gc3t
+Xbit_1_3 wwl_1 wbl_3 rwl_1 rbl_3 vss vnw gc3t
+Xbit_1_4 wwl_1 wbl_4 rwl_1 rbl_4 vss vnw gc3t
+Xbit_1_5 wwl_1 wbl_5 rwl_1 rbl_5 vss vnw gc3t
+Xbit_1_6 wwl_1 wbl_6 rwl_1 rbl_6 vss vnw gc3t
+Xbit_1_7 wwl_1 wbl_7 rwl_1 rbl_7 vss vnw gc3t
+Xbit_1_8 wwl_1 wbl_8 rwl_1 rbl_8 vss vnw gc3t
+Xbit_1_9 wwl_1 wbl_9 rwl_1 rbl_9 vss vnw gc3t
+Xbit_1_10 wwl_1 wbl_10 rwl_1 rbl_10 vss vnw gc3t
+Xbit_1_11 wwl_1 wbl_11 rwl_1 rbl_11 vss vnw gc3t
+Xbit_1_12 wwl_1 wbl_12 rwl_1 rbl_12 vss vnw gc3t
+Xbit_1_13 wwl_1 wbl_13 rwl_1 rbl_13 vss vnw gc3t
+Xbit_1_14 wwl_1 wbl_14 rwl_1 rbl_14 vss vnw gc3t
+Xbit_1_15 wwl_1 wbl_15 rwl_1 rbl_15 vss vnw gc3t
+Xbit_1_16 wwl_1 wbl_16 rwl_1 rbl_16 vss vnw gc3t
+Xbit_1_17 wwl_1 wbl_17 rwl_1 rbl_17 vss vnw gc3t
+Xbit_1_18 wwl_1 wbl_18 rwl_1 rbl_18 vss vnw gc3t
+Xbit_1_19 wwl_1 wbl_19 rwl_1 rbl_19 vss vnw gc3t
+Xbit_1_20 wwl_1 wbl_20 rwl_1 rbl_20 vss vnw gc3t
+Xbit_1_21 wwl_1 wbl_21 rwl_1 rbl_21 vss vnw gc3t
+Xbit_1_22 wwl_1 wbl_22 rwl_1 rbl_22 vss vnw gc3t
+Xbit_1_23 wwl_1 wbl_23 rwl_1 rbl_23 vss vnw gc3t
+Xbit_1_24 wwl_1 wbl_24 rwl_1 rbl_24 vss vnw gc3t
+Xbit_1_25 wwl_1 wbl_25 rwl_1 rbl_25 vss vnw gc3t
+Xbit_1_26 wwl_1 wbl_26 rwl_1 rbl_26 vss vnw gc3t
+Xbit_1_27 wwl_1 wbl_27 rwl_1 rbl_27 vss vnw gc3t
+Xbit_1_28 wwl_1 wbl_28 rwl_1 rbl_28 vss vnw gc3t
+Xbit_1_29 wwl_1 wbl_29 rwl_1 rbl_29 vss vnw gc3t
+Xbit_1_30 wwl_1 wbl_30 rwl_1 rbl_30 vss vnw gc3t
+Xbit_1_31 wwl_1 wbl_31 rwl_1 rbl_31 vss vnw gc3t
+Xbit_1_32 wwl_1 wbl_32 rwl_1 rbl_32 vss vnw gc3t
+Xbit_1_33 wwl_1 wbl_33 rwl_1 rbl_33 vss vnw gc3t
+Xbit_1_34 wwl_1 wbl_34 rwl_1 rbl_34 vss vnw gc3t
+Xbit_1_35 wwl_1 wbl_35 rwl_1 rbl_35 vss vnw gc3t
+Xbit_1_36 wwl_1 wbl_36 rwl_1 rbl_36 vss vnw gc3t
+Xbit_1_37 wwl_1 wbl_37 rwl_1 rbl_37 vss vnw gc3t
+Xbit_1_38 wwl_1 wbl_38 rwl_1 rbl_38 vss vnw gc3t
+Xbit_1_39 wwl_1 wbl_39 rwl_1 rbl_39 vss vnw gc3t
+Xbit_1_40 wwl_1 wbl_40 rwl_1 rbl_40 vss vnw gc3t
+Xbit_1_41 wwl_1 wbl_41 rwl_1 rbl_41 vss vnw gc3t
+Xbit_1_42 wwl_1 wbl_42 rwl_1 rbl_42 vss vnw gc3t
+Xbit_1_43 wwl_1 wbl_43 rwl_1 rbl_43 vss vnw gc3t
+Xbit_1_44 wwl_1 wbl_44 rwl_1 rbl_44 vss vnw gc3t
+Xbit_1_45 wwl_1 wbl_45 rwl_1 rbl_45 vss vnw gc3t
+Xbit_1_46 wwl_1 wbl_46 rwl_1 rbl_46 vss vnw gc3t
+Xbit_1_47 wwl_1 wbl_47 rwl_1 rbl_47 vss vnw gc3t
+Xbit_1_48 wwl_1 wbl_48 rwl_1 rbl_48 vss vnw gc3t
+Xbit_1_49 wwl_1 wbl_49 rwl_1 rbl_49 vss vnw gc3t
+Xbit_1_50 wwl_1 wbl_50 rwl_1 rbl_50 vss vnw gc3t
+Xbit_1_51 wwl_1 wbl_51 rwl_1 rbl_51 vss vnw gc3t
+Xbit_1_52 wwl_1 wbl_52 rwl_1 rbl_52 vss vnw gc3t
+Xbit_1_53 wwl_1 wbl_53 rwl_1 rbl_53 vss vnw gc3t
+Xbit_1_54 wwl_1 wbl_54 rwl_1 rbl_54 vss vnw gc3t
+Xbit_1_55 wwl_1 wbl_55 rwl_1 rbl_55 vss vnw gc3t
+Xrep_1 wwl_1 wbl_rep rwl_1 rbl_rep vss vnw gc3t_rep
+Xbit_2_0 wwl_2 wbl_0 rwl_2 rbl_0 vss vnw gc3t
+Xbit_2_1 wwl_2 wbl_1 rwl_2 rbl_1 vss vnw gc3t
+Xbit_2_2 wwl_2 wbl_2 rwl_2 rbl_2 vss vnw gc3t
+Xbit_2_3 wwl_2 wbl_3 rwl_2 rbl_3 vss vnw gc3t
+Xbit_2_4 wwl_2 wbl_4 rwl_2 rbl_4 vss vnw gc3t
+Xbit_2_5 wwl_2 wbl_5 rwl_2 rbl_5 vss vnw gc3t
+Xbit_2_6 wwl_2 wbl_6 rwl_2 rbl_6 vss vnw gc3t
+Xbit_2_7 wwl_2 wbl_7 rwl_2 rbl_7 vss vnw gc3t
+Xbit_2_8 wwl_2 wbl_8 rwl_2 rbl_8 vss vnw gc3t
+Xbit_2_9 wwl_2 wbl_9 rwl_2 rbl_9 vss vnw gc3t
+Xbit_2_10 wwl_2 wbl_10 rwl_2 rbl_10 vss vnw gc3t
+Xbit_2_11 wwl_2 wbl_11 rwl_2 rbl_11 vss vnw gc3t
+Xbit_2_12 wwl_2 wbl_12 rwl_2 rbl_12 vss vnw gc3t
+Xbit_2_13 wwl_2 wbl_13 rwl_2 rbl_13 vss vnw gc3t
+Xbit_2_14 wwl_2 wbl_14 rwl_2 rbl_14 vss vnw gc3t
+Xbit_2_15 wwl_2 wbl_15 rwl_2 rbl_15 vss vnw gc3t
+Xbit_2_16 wwl_2 wbl_16 rwl_2 rbl_16 vss vnw gc3t
+Xbit_2_17 wwl_2 wbl_17 rwl_2 rbl_17 vss vnw gc3t
+Xbit_2_18 wwl_2 wbl_18 rwl_2 rbl_18 vss vnw gc3t
+Xbit_2_19 wwl_2 wbl_19 rwl_2 rbl_19 vss vnw gc3t
+Xbit_2_20 wwl_2 wbl_20 rwl_2 rbl_20 vss vnw gc3t
+Xbit_2_21 wwl_2 wbl_21 rwl_2 rbl_21 vss vnw gc3t
+Xbit_2_22 wwl_2 wbl_22 rwl_2 rbl_22 vss vnw gc3t
+Xbit_2_23 wwl_2 wbl_23 rwl_2 rbl_23 vss vnw gc3t
+Xbit_2_24 wwl_2 wbl_24 rwl_2 rbl_24 vss vnw gc3t
+Xbit_2_25 wwl_2 wbl_25 rwl_2 rbl_25 vss vnw gc3t
+Xbit_2_26 wwl_2 wbl_26 rwl_2 rbl_26 vss vnw gc3t
+Xbit_2_27 wwl_2 wbl_27 rwl_2 rbl_27 vss vnw gc3t
+Xbit_2_28 wwl_2 wbl_28 rwl_2 rbl_28 vss vnw gc3t
+Xbit_2_29 wwl_2 wbl_29 rwl_2 rbl_29 vss vnw gc3t
+Xbit_2_30 wwl_2 wbl_30 rwl_2 rbl_30 vss vnw gc3t
+Xbit_2_31 wwl_2 wbl_31 rwl_2 rbl_31 vss vnw gc3t
+Xbit_2_32 wwl_2 wbl_32 rwl_2 rbl_32 vss vnw gc3t
+Xbit_2_33 wwl_2 wbl_33 rwl_2 rbl_33 vss vnw gc3t
+Xbit_2_34 wwl_2 wbl_34 rwl_2 rbl_34 vss vnw gc3t
+Xbit_2_35 wwl_2 wbl_35 rwl_2 rbl_35 vss vnw gc3t
+Xbit_2_36 wwl_2 wbl_36 rwl_2 rbl_36 vss vnw gc3t
+Xbit_2_37 wwl_2 wbl_37 rwl_2 rbl_37 vss vnw gc3t
+Xbit_2_38 wwl_2 wbl_38 rwl_2 rbl_38 vss vnw gc3t
+Xbit_2_39 wwl_2 wbl_39 rwl_2 rbl_39 vss vnw gc3t
+Xbit_2_40 wwl_2 wbl_40 rwl_2 rbl_40 vss vnw gc3t
+Xbit_2_41 wwl_2 wbl_41 rwl_2 rbl_41 vss vnw gc3t
+Xbit_2_42 wwl_2 wbl_42 rwl_2 rbl_42 vss vnw gc3t
+Xbit_2_43 wwl_2 wbl_43 rwl_2 rbl_43 vss vnw gc3t
+Xbit_2_44 wwl_2 wbl_44 rwl_2 rbl_44 vss vnw gc3t
+Xbit_2_45 wwl_2 wbl_45 rwl_2 rbl_45 vss vnw gc3t
+Xbit_2_46 wwl_2 wbl_46 rwl_2 rbl_46 vss vnw gc3t
+Xbit_2_47 wwl_2 wbl_47 rwl_2 rbl_47 vss vnw gc3t
+Xbit_2_48 wwl_2 wbl_48 rwl_2 rbl_48 vss vnw gc3t
+Xbit_2_49 wwl_2 wbl_49 rwl_2 rbl_49 vss vnw gc3t
+Xbit_2_50 wwl_2 wbl_50 rwl_2 rbl_50 vss vnw gc3t
+Xbit_2_51 wwl_2 wbl_51 rwl_2 rbl_51 vss vnw gc3t
+Xbit_2_52 wwl_2 wbl_52 rwl_2 rbl_52 vss vnw gc3t
+Xbit_2_53 wwl_2 wbl_53 rwl_2 rbl_53 vss vnw gc3t
+Xbit_2_54 wwl_2 wbl_54 rwl_2 rbl_54 vss vnw gc3t
+Xbit_2_55 wwl_2 wbl_55 rwl_2 rbl_55 vss vnw gc3t
+Xrep_2 wwl_2 wbl_rep rwl_2 rbl_rep vss vnw gc3t_rep
+Xbit_3_0 wwl_3 wbl_0 rwl_3 rbl_0 vss vnw gc3t
+Xbit_3_1 wwl_3 wbl_1 rwl_3 rbl_1 vss vnw gc3t
+Xbit_3_2 wwl_3 wbl_2 rwl_3 rbl_2 vss vnw gc3t
+Xbit_3_3 wwl_3 wbl_3 rwl_3 rbl_3 vss vnw gc3t
+Xbit_3_4 wwl_3 wbl_4 rwl_3 rbl_4 vss vnw gc3t
+Xbit_3_5 wwl_3 wbl_5 rwl_3 rbl_5 vss vnw gc3t
+Xbit_3_6 wwl_3 wbl_6 rwl_3 rbl_6 vss vnw gc3t
+Xbit_3_7 wwl_3 wbl_7 rwl_3 rbl_7 vss vnw gc3t
+Xbit_3_8 wwl_3 wbl_8 rwl_3 rbl_8 vss vnw gc3t
+Xbit_3_9 wwl_3 wbl_9 rwl_3 rbl_9 vss vnw gc3t
+Xbit_3_10 wwl_3 wbl_10 rwl_3 rbl_10 vss vnw gc3t
+Xbit_3_11 wwl_3 wbl_11 rwl_3 rbl_11 vss vnw gc3t
+Xbit_3_12 wwl_3 wbl_12 rwl_3 rbl_12 vss vnw gc3t
+Xbit_3_13 wwl_3 wbl_13 rwl_3 rbl_13 vss vnw gc3t
+Xbit_3_14 wwl_3 wbl_14 rwl_3 rbl_14 vss vnw gc3t
+Xbit_3_15 wwl_3 wbl_15 rwl_3 rbl_15 vss vnw gc3t
+Xbit_3_16 wwl_3 wbl_16 rwl_3 rbl_16 vss vnw gc3t
+Xbit_3_17 wwl_3 wbl_17 rwl_3 rbl_17 vss vnw gc3t
+Xbit_3_18 wwl_3 wbl_18 rwl_3 rbl_18 vss vnw gc3t
+Xbit_3_19 wwl_3 wbl_19 rwl_3 rbl_19 vss vnw gc3t
+Xbit_3_20 wwl_3 wbl_20 rwl_3 rbl_20 vss vnw gc3t
+Xbit_3_21 wwl_3 wbl_21 rwl_3 rbl_21 vss vnw gc3t
+Xbit_3_22 wwl_3 wbl_22 rwl_3 rbl_22 vss vnw gc3t
+Xbit_3_23 wwl_3 wbl_23 rwl_3 rbl_23 vss vnw gc3t
+Xbit_3_24 wwl_3 wbl_24 rwl_3 rbl_24 vss vnw gc3t
+Xbit_3_25 wwl_3 wbl_25 rwl_3 rbl_25 vss vnw gc3t
+Xbit_3_26 wwl_3 wbl_26 rwl_3 rbl_26 vss vnw gc3t
+Xbit_3_27 wwl_3 wbl_27 rwl_3 rbl_27 vss vnw gc3t
+Xbit_3_28 wwl_3 wbl_28 rwl_3 rbl_28 vss vnw gc3t
+Xbit_3_29 wwl_3 wbl_29 rwl_3 rbl_29 vss vnw gc3t
+Xbit_3_30 wwl_3 wbl_30 rwl_3 rbl_30 vss vnw gc3t
+Xbit_3_31 wwl_3 wbl_31 rwl_3 rbl_31 vss vnw gc3t
+Xbit_3_32 wwl_3 wbl_32 rwl_3 rbl_32 vss vnw gc3t
+Xbit_3_33 wwl_3 wbl_33 rwl_3 rbl_33 vss vnw gc3t
+Xbit_3_34 wwl_3 wbl_34 rwl_3 rbl_34 vss vnw gc3t
+Xbit_3_35 wwl_3 wbl_35 rwl_3 rbl_35 vss vnw gc3t
+Xbit_3_36 wwl_3 wbl_36 rwl_3 rbl_36 vss vnw gc3t
+Xbit_3_37 wwl_3 wbl_37 rwl_3 rbl_37 vss vnw gc3t
+Xbit_3_38 wwl_3 wbl_38 rwl_3 rbl_38 vss vnw gc3t
+Xbit_3_39 wwl_3 wbl_39 rwl_3 rbl_39 vss vnw gc3t
+Xbit_3_40 wwl_3 wbl_40 rwl_3 rbl_40 vss vnw gc3t
+Xbit_3_41 wwl_3 wbl_41 rwl_3 rbl_41 vss vnw gc3t
+Xbit_3_42 wwl_3 wbl_42 rwl_3 rbl_42 vss vnw gc3t
+Xbit_3_43 wwl_3 wbl_43 rwl_3 rbl_43 vss vnw gc3t
+Xbit_3_44 wwl_3 wbl_44 rwl_3 rbl_44 vss vnw gc3t
+Xbit_3_45 wwl_3 wbl_45 rwl_3 rbl_45 vss vnw gc3t
+Xbit_3_46 wwl_3 wbl_46 rwl_3 rbl_46 vss vnw gc3t
+Xbit_3_47 wwl_3 wbl_47 rwl_3 rbl_47 vss vnw gc3t
+Xbit_3_48 wwl_3 wbl_48 rwl_3 rbl_48 vss vnw gc3t
+Xbit_3_49 wwl_3 wbl_49 rwl_3 rbl_49 vss vnw gc3t
+Xbit_3_50 wwl_3 wbl_50 rwl_3 rbl_50 vss vnw gc3t
+Xbit_3_51 wwl_3 wbl_51 rwl_3 rbl_51 vss vnw gc3t
+Xbit_3_52 wwl_3 wbl_52 rwl_3 rbl_52 vss vnw gc3t
+Xbit_3_53 wwl_3 wbl_53 rwl_3 rbl_53 vss vnw gc3t
+Xbit_3_54 wwl_3 wbl_54 rwl_3 rbl_54 vss vnw gc3t
+Xbit_3_55 wwl_3 wbl_55 rwl_3 rbl_55 vss vnw gc3t
+Xrep_3 wwl_3 wbl_rep rwl_3 rbl_rep vss vnw gc3t_rep
+Xbit_4_0 wwl_4 wbl_0 rwl_4 rbl_0 vss vnw gc3t
+Xbit_4_1 wwl_4 wbl_1 rwl_4 rbl_1 vss vnw gc3t
+Xbit_4_2 wwl_4 wbl_2 rwl_4 rbl_2 vss vnw gc3t
+Xbit_4_3 wwl_4 wbl_3 rwl_4 rbl_3 vss vnw gc3t
+Xbit_4_4 wwl_4 wbl_4 rwl_4 rbl_4 vss vnw gc3t
+Xbit_4_5 wwl_4 wbl_5 rwl_4 rbl_5 vss vnw gc3t
+Xbit_4_6 wwl_4 wbl_6 rwl_4 rbl_6 vss vnw gc3t
+Xbit_4_7 wwl_4 wbl_7 rwl_4 rbl_7 vss vnw gc3t
+Xbit_4_8 wwl_4 wbl_8 rwl_4 rbl_8 vss vnw gc3t
+Xbit_4_9 wwl_4 wbl_9 rwl_4 rbl_9 vss vnw gc3t
+Xbit_4_10 wwl_4 wbl_10 rwl_4 rbl_10 vss vnw gc3t
+Xbit_4_11 wwl_4 wbl_11 rwl_4 rbl_11 vss vnw gc3t
+Xbit_4_12 wwl_4 wbl_12 rwl_4 rbl_12 vss vnw gc3t
+Xbit_4_13 wwl_4 wbl_13 rwl_4 rbl_13 vss vnw gc3t
+Xbit_4_14 wwl_4 wbl_14 rwl_4 rbl_14 vss vnw gc3t
+Xbit_4_15 wwl_4 wbl_15 rwl_4 rbl_15 vss vnw gc3t
+Xbit_4_16 wwl_4 wbl_16 rwl_4 rbl_16 vss vnw gc3t
+Xbit_4_17 wwl_4 wbl_17 rwl_4 rbl_17 vss vnw gc3t
+Xbit_4_18 wwl_4 wbl_18 rwl_4 rbl_18 vss vnw gc3t
+Xbit_4_19 wwl_4 wbl_19 rwl_4 rbl_19 vss vnw gc3t
+Xbit_4_20 wwl_4 wbl_20 rwl_4 rbl_20 vss vnw gc3t
+Xbit_4_21 wwl_4 wbl_21 rwl_4 rbl_21 vss vnw gc3t
+Xbit_4_22 wwl_4 wbl_22 rwl_4 rbl_22 vss vnw gc3t
+Xbit_4_23 wwl_4 wbl_23 rwl_4 rbl_23 vss vnw gc3t
+Xbit_4_24 wwl_4 wbl_24 rwl_4 rbl_24 vss vnw gc3t
+Xbit_4_25 wwl_4 wbl_25 rwl_4 rbl_25 vss vnw gc3t
+Xbit_4_26 wwl_4 wbl_26 rwl_4 rbl_26 vss vnw gc3t
+Xbit_4_27 wwl_4 wbl_27 rwl_4 rbl_27 vss vnw gc3t
+Xbit_4_28 wwl_4 wbl_28 rwl_4 rbl_28 vss vnw gc3t
+Xbit_4_29 wwl_4 wbl_29 rwl_4 rbl_29 vss vnw gc3t
+Xbit_4_30 wwl_4 wbl_30 rwl_4 rbl_30 vss vnw gc3t
+Xbit_4_31 wwl_4 wbl_31 rwl_4 rbl_31 vss vnw gc3t
+Xbit_4_32 wwl_4 wbl_32 rwl_4 rbl_32 vss vnw gc3t
+Xbit_4_33 wwl_4 wbl_33 rwl_4 rbl_33 vss vnw gc3t
+Xbit_4_34 wwl_4 wbl_34 rwl_4 rbl_34 vss vnw gc3t
+Xbit_4_35 wwl_4 wbl_35 rwl_4 rbl_35 vss vnw gc3t
+Xbit_4_36 wwl_4 wbl_36 rwl_4 rbl_36 vss vnw gc3t
+Xbit_4_37 wwl_4 wbl_37 rwl_4 rbl_37 vss vnw gc3t
+Xbit_4_38 wwl_4 wbl_38 rwl_4 rbl_38 vss vnw gc3t
+Xbit_4_39 wwl_4 wbl_39 rwl_4 rbl_39 vss vnw gc3t
+Xbit_4_40 wwl_4 wbl_40 rwl_4 rbl_40 vss vnw gc3t
+Xbit_4_41 wwl_4 wbl_41 rwl_4 rbl_41 vss vnw gc3t
+Xbit_4_42 wwl_4 wbl_42 rwl_4 rbl_42 vss vnw gc3t
+Xbit_4_43 wwl_4 wbl_43 rwl_4 rbl_43 vss vnw gc3t
+Xbit_4_44 wwl_4 wbl_44 rwl_4 rbl_44 vss vnw gc3t
+Xbit_4_45 wwl_4 wbl_45 rwl_4 rbl_45 vss vnw gc3t
+Xbit_4_46 wwl_4 wbl_46 rwl_4 rbl_46 vss vnw gc3t
+Xbit_4_47 wwl_4 wbl_47 rwl_4 rbl_47 vss vnw gc3t
+Xbit_4_48 wwl_4 wbl_48 rwl_4 rbl_48 vss vnw gc3t
+Xbit_4_49 wwl_4 wbl_49 rwl_4 rbl_49 vss vnw gc3t
+Xbit_4_50 wwl_4 wbl_50 rwl_4 rbl_50 vss vnw gc3t
+Xbit_4_51 wwl_4 wbl_51 rwl_4 rbl_51 vss vnw gc3t
+Xbit_4_52 wwl_4 wbl_52 rwl_4 rbl_52 vss vnw gc3t
+Xbit_4_53 wwl_4 wbl_53 rwl_4 rbl_53 vss vnw gc3t
+Xbit_4_54 wwl_4 wbl_54 rwl_4 rbl_54 vss vnw gc3t
+Xbit_4_55 wwl_4 wbl_55 rwl_4 rbl_55 vss vnw gc3t
+Xrep_4 wwl_4 wbl_rep rwl_4 rbl_rep vss vnw gc3t_rep
+Xbit_5_0 wwl_5 wbl_0 rwl_5 rbl_0 vss vnw gc3t
+Xbit_5_1 wwl_5 wbl_1 rwl_5 rbl_1 vss vnw gc3t
+Xbit_5_2 wwl_5 wbl_2 rwl_5 rbl_2 vss vnw gc3t
+Xbit_5_3 wwl_5 wbl_3 rwl_5 rbl_3 vss vnw gc3t
+Xbit_5_4 wwl_5 wbl_4 rwl_5 rbl_4 vss vnw gc3t
+Xbit_5_5 wwl_5 wbl_5 rwl_5 rbl_5 vss vnw gc3t
+Xbit_5_6 wwl_5 wbl_6 rwl_5 rbl_6 vss vnw gc3t
+Xbit_5_7 wwl_5 wbl_7 rwl_5 rbl_7 vss vnw gc3t
+Xbit_5_8 wwl_5 wbl_8 rwl_5 rbl_8 vss vnw gc3t
+Xbit_5_9 wwl_5 wbl_9 rwl_5 rbl_9 vss vnw gc3t
+Xbit_5_10 wwl_5 wbl_10 rwl_5 rbl_10 vss vnw gc3t
+Xbit_5_11 wwl_5 wbl_11 rwl_5 rbl_11 vss vnw gc3t
+Xbit_5_12 wwl_5 wbl_12 rwl_5 rbl_12 vss vnw gc3t
+Xbit_5_13 wwl_5 wbl_13 rwl_5 rbl_13 vss vnw gc3t
+Xbit_5_14 wwl_5 wbl_14 rwl_5 rbl_14 vss vnw gc3t
+Xbit_5_15 wwl_5 wbl_15 rwl_5 rbl_15 vss vnw gc3t
+Xbit_5_16 wwl_5 wbl_16 rwl_5 rbl_16 vss vnw gc3t
+Xbit_5_17 wwl_5 wbl_17 rwl_5 rbl_17 vss vnw gc3t
+Xbit_5_18 wwl_5 wbl_18 rwl_5 rbl_18 vss vnw gc3t
+Xbit_5_19 wwl_5 wbl_19 rwl_5 rbl_19 vss vnw gc3t
+Xbit_5_20 wwl_5 wbl_20 rwl_5 rbl_20 vss vnw gc3t
+Xbit_5_21 wwl_5 wbl_21 rwl_5 rbl_21 vss vnw gc3t
+Xbit_5_22 wwl_5 wbl_22 rwl_5 rbl_22 vss vnw gc3t
+Xbit_5_23 wwl_5 wbl_23 rwl_5 rbl_23 vss vnw gc3t
+Xbit_5_24 wwl_5 wbl_24 rwl_5 rbl_24 vss vnw gc3t
+Xbit_5_25 wwl_5 wbl_25 rwl_5 rbl_25 vss vnw gc3t
+Xbit_5_26 wwl_5 wbl_26 rwl_5 rbl_26 vss vnw gc3t
+Xbit_5_27 wwl_5 wbl_27 rwl_5 rbl_27 vss vnw gc3t
+Xbit_5_28 wwl_5 wbl_28 rwl_5 rbl_28 vss vnw gc3t
+Xbit_5_29 wwl_5 wbl_29 rwl_5 rbl_29 vss vnw gc3t
+Xbit_5_30 wwl_5 wbl_30 rwl_5 rbl_30 vss vnw gc3t
+Xbit_5_31 wwl_5 wbl_31 rwl_5 rbl_31 vss vnw gc3t
+Xbit_5_32 wwl_5 wbl_32 rwl_5 rbl_32 vss vnw gc3t
+Xbit_5_33 wwl_5 wbl_33 rwl_5 rbl_33 vss vnw gc3t
+Xbit_5_34 wwl_5 wbl_34 rwl_5 rbl_34 vss vnw gc3t
+Xbit_5_35 wwl_5 wbl_35 rwl_5 rbl_35 vss vnw gc3t
+Xbit_5_36 wwl_5 wbl_36 rwl_5 rbl_36 vss vnw gc3t
+Xbit_5_37 wwl_5 wbl_37 rwl_5 rbl_37 vss vnw gc3t
+Xbit_5_38 wwl_5 wbl_38 rwl_5 rbl_38 vss vnw gc3t
+Xbit_5_39 wwl_5 wbl_39 rwl_5 rbl_39 vss vnw gc3t
+Xbit_5_40 wwl_5 wbl_40 rwl_5 rbl_40 vss vnw gc3t
+Xbit_5_41 wwl_5 wbl_41 rwl_5 rbl_41 vss vnw gc3t
+Xbit_5_42 wwl_5 wbl_42 rwl_5 rbl_42 vss vnw gc3t
+Xbit_5_43 wwl_5 wbl_43 rwl_5 rbl_43 vss vnw gc3t
+Xbit_5_44 wwl_5 wbl_44 rwl_5 rbl_44 vss vnw gc3t
+Xbit_5_45 wwl_5 wbl_45 rwl_5 rbl_45 vss vnw gc3t
+Xbit_5_46 wwl_5 wbl_46 rwl_5 rbl_46 vss vnw gc3t
+Xbit_5_47 wwl_5 wbl_47 rwl_5 rbl_47 vss vnw gc3t
+Xbit_5_48 wwl_5 wbl_48 rwl_5 rbl_48 vss vnw gc3t
+Xbit_5_49 wwl_5 wbl_49 rwl_5 rbl_49 vss vnw gc3t
+Xbit_5_50 wwl_5 wbl_50 rwl_5 rbl_50 vss vnw gc3t
+Xbit_5_51 wwl_5 wbl_51 rwl_5 rbl_51 vss vnw gc3t
+Xbit_5_52 wwl_5 wbl_52 rwl_5 rbl_52 vss vnw gc3t
+Xbit_5_53 wwl_5 wbl_53 rwl_5 rbl_53 vss vnw gc3t
+Xbit_5_54 wwl_5 wbl_54 rwl_5 rbl_54 vss vnw gc3t
+Xbit_5_55 wwl_5 wbl_55 rwl_5 rbl_55 vss vnw gc3t
+Xrep_5 wwl_5 wbl_rep rwl_5 rbl_rep vss vnw gc3t_rep
+Xbit_6_0 wwl_6 wbl_0 rwl_6 rbl_0 vss vnw gc3t
+Xbit_6_1 wwl_6 wbl_1 rwl_6 rbl_1 vss vnw gc3t
+Xbit_6_2 wwl_6 wbl_2 rwl_6 rbl_2 vss vnw gc3t
+Xbit_6_3 wwl_6 wbl_3 rwl_6 rbl_3 vss vnw gc3t
+Xbit_6_4 wwl_6 wbl_4 rwl_6 rbl_4 vss vnw gc3t
+Xbit_6_5 wwl_6 wbl_5 rwl_6 rbl_5 vss vnw gc3t
+Xbit_6_6 wwl_6 wbl_6 rwl_6 rbl_6 vss vnw gc3t
+Xbit_6_7 wwl_6 wbl_7 rwl_6 rbl_7 vss vnw gc3t
+Xbit_6_8 wwl_6 wbl_8 rwl_6 rbl_8 vss vnw gc3t
+Xbit_6_9 wwl_6 wbl_9 rwl_6 rbl_9 vss vnw gc3t
+Xbit_6_10 wwl_6 wbl_10 rwl_6 rbl_10 vss vnw gc3t
+Xbit_6_11 wwl_6 wbl_11 rwl_6 rbl_11 vss vnw gc3t
+Xbit_6_12 wwl_6 wbl_12 rwl_6 rbl_12 vss vnw gc3t
+Xbit_6_13 wwl_6 wbl_13 rwl_6 rbl_13 vss vnw gc3t
+Xbit_6_14 wwl_6 wbl_14 rwl_6 rbl_14 vss vnw gc3t
+Xbit_6_15 wwl_6 wbl_15 rwl_6 rbl_15 vss vnw gc3t
+Xbit_6_16 wwl_6 wbl_16 rwl_6 rbl_16 vss vnw gc3t
+Xbit_6_17 wwl_6 wbl_17 rwl_6 rbl_17 vss vnw gc3t
+Xbit_6_18 wwl_6 wbl_18 rwl_6 rbl_18 vss vnw gc3t
+Xbit_6_19 wwl_6 wbl_19 rwl_6 rbl_19 vss vnw gc3t
+Xbit_6_20 wwl_6 wbl_20 rwl_6 rbl_20 vss vnw gc3t
+Xbit_6_21 wwl_6 wbl_21 rwl_6 rbl_21 vss vnw gc3t
+Xbit_6_22 wwl_6 wbl_22 rwl_6 rbl_22 vss vnw gc3t
+Xbit_6_23 wwl_6 wbl_23 rwl_6 rbl_23 vss vnw gc3t
+Xbit_6_24 wwl_6 wbl_24 rwl_6 rbl_24 vss vnw gc3t
+Xbit_6_25 wwl_6 wbl_25 rwl_6 rbl_25 vss vnw gc3t
+Xbit_6_26 wwl_6 wbl_26 rwl_6 rbl_26 vss vnw gc3t
+Xbit_6_27 wwl_6 wbl_27 rwl_6 rbl_27 vss vnw gc3t
+Xbit_6_28 wwl_6 wbl_28 rwl_6 rbl_28 vss vnw gc3t
+Xbit_6_29 wwl_6 wbl_29 rwl_6 rbl_29 vss vnw gc3t
+Xbit_6_30 wwl_6 wbl_30 rwl_6 rbl_30 vss vnw gc3t
+Xbit_6_31 wwl_6 wbl_31 rwl_6 rbl_31 vss vnw gc3t
+Xbit_6_32 wwl_6 wbl_32 rwl_6 rbl_32 vss vnw gc3t
+Xbit_6_33 wwl_6 wbl_33 rwl_6 rbl_33 vss vnw gc3t
+Xbit_6_34 wwl_6 wbl_34 rwl_6 rbl_34 vss vnw gc3t
+Xbit_6_35 wwl_6 wbl_35 rwl_6 rbl_35 vss vnw gc3t
+Xbit_6_36 wwl_6 wbl_36 rwl_6 rbl_36 vss vnw gc3t
+Xbit_6_37 wwl_6 wbl_37 rwl_6 rbl_37 vss vnw gc3t
+Xbit_6_38 wwl_6 wbl_38 rwl_6 rbl_38 vss vnw gc3t
+Xbit_6_39 wwl_6 wbl_39 rwl_6 rbl_39 vss vnw gc3t
+Xbit_6_40 wwl_6 wbl_40 rwl_6 rbl_40 vss vnw gc3t
+Xbit_6_41 wwl_6 wbl_41 rwl_6 rbl_41 vss vnw gc3t
+Xbit_6_42 wwl_6 wbl_42 rwl_6 rbl_42 vss vnw gc3t
+Xbit_6_43 wwl_6 wbl_43 rwl_6 rbl_43 vss vnw gc3t
+Xbit_6_44 wwl_6 wbl_44 rwl_6 rbl_44 vss vnw gc3t
+Xbit_6_45 wwl_6 wbl_45 rwl_6 rbl_45 vss vnw gc3t
+Xbit_6_46 wwl_6 wbl_46 rwl_6 rbl_46 vss vnw gc3t
+Xbit_6_47 wwl_6 wbl_47 rwl_6 rbl_47 vss vnw gc3t
+Xbit_6_48 wwl_6 wbl_48 rwl_6 rbl_48 vss vnw gc3t
+Xbit_6_49 wwl_6 wbl_49 rwl_6 rbl_49 vss vnw gc3t
+Xbit_6_50 wwl_6 wbl_50 rwl_6 rbl_50 vss vnw gc3t
+Xbit_6_51 wwl_6 wbl_51 rwl_6 rbl_51 vss vnw gc3t
+Xbit_6_52 wwl_6 wbl_52 rwl_6 rbl_52 vss vnw gc3t
+Xbit_6_53 wwl_6 wbl_53 rwl_6 rbl_53 vss vnw gc3t
+Xbit_6_54 wwl_6 wbl_54 rwl_6 rbl_54 vss vnw gc3t
+Xbit_6_55 wwl_6 wbl_55 rwl_6 rbl_55 vss vnw gc3t
+Xrep_6 wwl_6 wbl_rep rwl_6 rbl_rep vss vnw gc3t_rep
+Xbit_7_0 wwl_7 wbl_0 rwl_7 rbl_0 vss vnw gc3t
+Xbit_7_1 wwl_7 wbl_1 rwl_7 rbl_1 vss vnw gc3t
+Xbit_7_2 wwl_7 wbl_2 rwl_7 rbl_2 vss vnw gc3t
+Xbit_7_3 wwl_7 wbl_3 rwl_7 rbl_3 vss vnw gc3t
+Xbit_7_4 wwl_7 wbl_4 rwl_7 rbl_4 vss vnw gc3t
+Xbit_7_5 wwl_7 wbl_5 rwl_7 rbl_5 vss vnw gc3t
+Xbit_7_6 wwl_7 wbl_6 rwl_7 rbl_6 vss vnw gc3t
+Xbit_7_7 wwl_7 wbl_7 rwl_7 rbl_7 vss vnw gc3t
+Xbit_7_8 wwl_7 wbl_8 rwl_7 rbl_8 vss vnw gc3t
+Xbit_7_9 wwl_7 wbl_9 rwl_7 rbl_9 vss vnw gc3t
+Xbit_7_10 wwl_7 wbl_10 rwl_7 rbl_10 vss vnw gc3t
+Xbit_7_11 wwl_7 wbl_11 rwl_7 rbl_11 vss vnw gc3t
+Xbit_7_12 wwl_7 wbl_12 rwl_7 rbl_12 vss vnw gc3t
+Xbit_7_13 wwl_7 wbl_13 rwl_7 rbl_13 vss vnw gc3t
+Xbit_7_14 wwl_7 wbl_14 rwl_7 rbl_14 vss vnw gc3t
+Xbit_7_15 wwl_7 wbl_15 rwl_7 rbl_15 vss vnw gc3t
+Xbit_7_16 wwl_7 wbl_16 rwl_7 rbl_16 vss vnw gc3t
+Xbit_7_17 wwl_7 wbl_17 rwl_7 rbl_17 vss vnw gc3t
+Xbit_7_18 wwl_7 wbl_18 rwl_7 rbl_18 vss vnw gc3t
+Xbit_7_19 wwl_7 wbl_19 rwl_7 rbl_19 vss vnw gc3t
+Xbit_7_20 wwl_7 wbl_20 rwl_7 rbl_20 vss vnw gc3t
+Xbit_7_21 wwl_7 wbl_21 rwl_7 rbl_21 vss vnw gc3t
+Xbit_7_22 wwl_7 wbl_22 rwl_7 rbl_22 vss vnw gc3t
+Xbit_7_23 wwl_7 wbl_23 rwl_7 rbl_23 vss vnw gc3t
+Xbit_7_24 wwl_7 wbl_24 rwl_7 rbl_24 vss vnw gc3t
+Xbit_7_25 wwl_7 wbl_25 rwl_7 rbl_25 vss vnw gc3t
+Xbit_7_26 wwl_7 wbl_26 rwl_7 rbl_26 vss vnw gc3t
+Xbit_7_27 wwl_7 wbl_27 rwl_7 rbl_27 vss vnw gc3t
+Xbit_7_28 wwl_7 wbl_28 rwl_7 rbl_28 vss vnw gc3t
+Xbit_7_29 wwl_7 wbl_29 rwl_7 rbl_29 vss vnw gc3t
+Xbit_7_30 wwl_7 wbl_30 rwl_7 rbl_30 vss vnw gc3t
+Xbit_7_31 wwl_7 wbl_31 rwl_7 rbl_31 vss vnw gc3t
+Xbit_7_32 wwl_7 wbl_32 rwl_7 rbl_32 vss vnw gc3t
+Xbit_7_33 wwl_7 wbl_33 rwl_7 rbl_33 vss vnw gc3t
+Xbit_7_34 wwl_7 wbl_34 rwl_7 rbl_34 vss vnw gc3t
+Xbit_7_35 wwl_7 wbl_35 rwl_7 rbl_35 vss vnw gc3t
+Xbit_7_36 wwl_7 wbl_36 rwl_7 rbl_36 vss vnw gc3t
+Xbit_7_37 wwl_7 wbl_37 rwl_7 rbl_37 vss vnw gc3t
+Xbit_7_38 wwl_7 wbl_38 rwl_7 rbl_38 vss vnw gc3t
+Xbit_7_39 wwl_7 wbl_39 rwl_7 rbl_39 vss vnw gc3t
+Xbit_7_40 wwl_7 wbl_40 rwl_7 rbl_40 vss vnw gc3t
+Xbit_7_41 wwl_7 wbl_41 rwl_7 rbl_41 vss vnw gc3t
+Xbit_7_42 wwl_7 wbl_42 rwl_7 rbl_42 vss vnw gc3t
+Xbit_7_43 wwl_7 wbl_43 rwl_7 rbl_43 vss vnw gc3t
+Xbit_7_44 wwl_7 wbl_44 rwl_7 rbl_44 vss vnw gc3t
+Xbit_7_45 wwl_7 wbl_45 rwl_7 rbl_45 vss vnw gc3t
+Xbit_7_46 wwl_7 wbl_46 rwl_7 rbl_46 vss vnw gc3t
+Xbit_7_47 wwl_7 wbl_47 rwl_7 rbl_47 vss vnw gc3t
+Xbit_7_48 wwl_7 wbl_48 rwl_7 rbl_48 vss vnw gc3t
+Xbit_7_49 wwl_7 wbl_49 rwl_7 rbl_49 vss vnw gc3t
+Xbit_7_50 wwl_7 wbl_50 rwl_7 rbl_50 vss vnw gc3t
+Xbit_7_51 wwl_7 wbl_51 rwl_7 rbl_51 vss vnw gc3t
+Xbit_7_52 wwl_7 wbl_52 rwl_7 rbl_52 vss vnw gc3t
+Xbit_7_53 wwl_7 wbl_53 rwl_7 rbl_53 vss vnw gc3t
+Xbit_7_54 wwl_7 wbl_54 rwl_7 rbl_54 vss vnw gc3t
+Xbit_7_55 wwl_7 wbl_55 rwl_7 rbl_55 vss vnw gc3t
+Xrep_7 wwl_7 wbl_rep rwl_7 rbl_rep vss vnw gc3t_rep
+Xbit_8_0 wwl_8 wbl_0 rwl_8 rbl_0 vss vnw gc3t
+Xbit_8_1 wwl_8 wbl_1 rwl_8 rbl_1 vss vnw gc3t
+Xbit_8_2 wwl_8 wbl_2 rwl_8 rbl_2 vss vnw gc3t
+Xbit_8_3 wwl_8 wbl_3 rwl_8 rbl_3 vss vnw gc3t
+Xbit_8_4 wwl_8 wbl_4 rwl_8 rbl_4 vss vnw gc3t
+Xbit_8_5 wwl_8 wbl_5 rwl_8 rbl_5 vss vnw gc3t
+Xbit_8_6 wwl_8 wbl_6 rwl_8 rbl_6 vss vnw gc3t
+Xbit_8_7 wwl_8 wbl_7 rwl_8 rbl_7 vss vnw gc3t
+Xbit_8_8 wwl_8 wbl_8 rwl_8 rbl_8 vss vnw gc3t
+Xbit_8_9 wwl_8 wbl_9 rwl_8 rbl_9 vss vnw gc3t
+Xbit_8_10 wwl_8 wbl_10 rwl_8 rbl_10 vss vnw gc3t
+Xbit_8_11 wwl_8 wbl_11 rwl_8 rbl_11 vss vnw gc3t
+Xbit_8_12 wwl_8 wbl_12 rwl_8 rbl_12 vss vnw gc3t
+Xbit_8_13 wwl_8 wbl_13 rwl_8 rbl_13 vss vnw gc3t
+Xbit_8_14 wwl_8 wbl_14 rwl_8 rbl_14 vss vnw gc3t
+Xbit_8_15 wwl_8 wbl_15 rwl_8 rbl_15 vss vnw gc3t
+Xbit_8_16 wwl_8 wbl_16 rwl_8 rbl_16 vss vnw gc3t
+Xbit_8_17 wwl_8 wbl_17 rwl_8 rbl_17 vss vnw gc3t
+Xbit_8_18 wwl_8 wbl_18 rwl_8 rbl_18 vss vnw gc3t
+Xbit_8_19 wwl_8 wbl_19 rwl_8 rbl_19 vss vnw gc3t
+Xbit_8_20 wwl_8 wbl_20 rwl_8 rbl_20 vss vnw gc3t
+Xbit_8_21 wwl_8 wbl_21 rwl_8 rbl_21 vss vnw gc3t
+Xbit_8_22 wwl_8 wbl_22 rwl_8 rbl_22 vss vnw gc3t
+Xbit_8_23 wwl_8 wbl_23 rwl_8 rbl_23 vss vnw gc3t
+Xbit_8_24 wwl_8 wbl_24 rwl_8 rbl_24 vss vnw gc3t
+Xbit_8_25 wwl_8 wbl_25 rwl_8 rbl_25 vss vnw gc3t
+Xbit_8_26 wwl_8 wbl_26 rwl_8 rbl_26 vss vnw gc3t
+Xbit_8_27 wwl_8 wbl_27 rwl_8 rbl_27 vss vnw gc3t
+Xbit_8_28 wwl_8 wbl_28 rwl_8 rbl_28 vss vnw gc3t
+Xbit_8_29 wwl_8 wbl_29 rwl_8 rbl_29 vss vnw gc3t
+Xbit_8_30 wwl_8 wbl_30 rwl_8 rbl_30 vss vnw gc3t
+Xbit_8_31 wwl_8 wbl_31 rwl_8 rbl_31 vss vnw gc3t
+Xbit_8_32 wwl_8 wbl_32 rwl_8 rbl_32 vss vnw gc3t
+Xbit_8_33 wwl_8 wbl_33 rwl_8 rbl_33 vss vnw gc3t
+Xbit_8_34 wwl_8 wbl_34 rwl_8 rbl_34 vss vnw gc3t
+Xbit_8_35 wwl_8 wbl_35 rwl_8 rbl_35 vss vnw gc3t
+Xbit_8_36 wwl_8 wbl_36 rwl_8 rbl_36 vss vnw gc3t
+Xbit_8_37 wwl_8 wbl_37 rwl_8 rbl_37 vss vnw gc3t
+Xbit_8_38 wwl_8 wbl_38 rwl_8 rbl_38 vss vnw gc3t
+Xbit_8_39 wwl_8 wbl_39 rwl_8 rbl_39 vss vnw gc3t
+Xbit_8_40 wwl_8 wbl_40 rwl_8 rbl_40 vss vnw gc3t
+Xbit_8_41 wwl_8 wbl_41 rwl_8 rbl_41 vss vnw gc3t
+Xbit_8_42 wwl_8 wbl_42 rwl_8 rbl_42 vss vnw gc3t
+Xbit_8_43 wwl_8 wbl_43 rwl_8 rbl_43 vss vnw gc3t
+Xbit_8_44 wwl_8 wbl_44 rwl_8 rbl_44 vss vnw gc3t
+Xbit_8_45 wwl_8 wbl_45 rwl_8 rbl_45 vss vnw gc3t
+Xbit_8_46 wwl_8 wbl_46 rwl_8 rbl_46 vss vnw gc3t
+Xbit_8_47 wwl_8 wbl_47 rwl_8 rbl_47 vss vnw gc3t
+Xbit_8_48 wwl_8 wbl_48 rwl_8 rbl_48 vss vnw gc3t
+Xbit_8_49 wwl_8 wbl_49 rwl_8 rbl_49 vss vnw gc3t
+Xbit_8_50 wwl_8 wbl_50 rwl_8 rbl_50 vss vnw gc3t
+Xbit_8_51 wwl_8 wbl_51 rwl_8 rbl_51 vss vnw gc3t
+Xbit_8_52 wwl_8 wbl_52 rwl_8 rbl_52 vss vnw gc3t
+Xbit_8_53 wwl_8 wbl_53 rwl_8 rbl_53 vss vnw gc3t
+Xbit_8_54 wwl_8 wbl_54 rwl_8 rbl_54 vss vnw gc3t
+Xbit_8_55 wwl_8 wbl_55 rwl_8 rbl_55 vss vnw gc3t
+Xrep_8 wwl_8 wbl_rep rwl_8 rbl_rep vss vnw gc3t_rep
+Xbit_9_0 wwl_9 wbl_0 rwl_9 rbl_0 vss vnw gc3t
+Xbit_9_1 wwl_9 wbl_1 rwl_9 rbl_1 vss vnw gc3t
+Xbit_9_2 wwl_9 wbl_2 rwl_9 rbl_2 vss vnw gc3t
+Xbit_9_3 wwl_9 wbl_3 rwl_9 rbl_3 vss vnw gc3t
+Xbit_9_4 wwl_9 wbl_4 rwl_9 rbl_4 vss vnw gc3t
+Xbit_9_5 wwl_9 wbl_5 rwl_9 rbl_5 vss vnw gc3t
+Xbit_9_6 wwl_9 wbl_6 rwl_9 rbl_6 vss vnw gc3t
+Xbit_9_7 wwl_9 wbl_7 rwl_9 rbl_7 vss vnw gc3t
+Xbit_9_8 wwl_9 wbl_8 rwl_9 rbl_8 vss vnw gc3t
+Xbit_9_9 wwl_9 wbl_9 rwl_9 rbl_9 vss vnw gc3t
+Xbit_9_10 wwl_9 wbl_10 rwl_9 rbl_10 vss vnw gc3t
+Xbit_9_11 wwl_9 wbl_11 rwl_9 rbl_11 vss vnw gc3t
+Xbit_9_12 wwl_9 wbl_12 rwl_9 rbl_12 vss vnw gc3t
+Xbit_9_13 wwl_9 wbl_13 rwl_9 rbl_13 vss vnw gc3t
+Xbit_9_14 wwl_9 wbl_14 rwl_9 rbl_14 vss vnw gc3t
+Xbit_9_15 wwl_9 wbl_15 rwl_9 rbl_15 vss vnw gc3t
+Xbit_9_16 wwl_9 wbl_16 rwl_9 rbl_16 vss vnw gc3t
+Xbit_9_17 wwl_9 wbl_17 rwl_9 rbl_17 vss vnw gc3t
+Xbit_9_18 wwl_9 wbl_18 rwl_9 rbl_18 vss vnw gc3t
+Xbit_9_19 wwl_9 wbl_19 rwl_9 rbl_19 vss vnw gc3t
+Xbit_9_20 wwl_9 wbl_20 rwl_9 rbl_20 vss vnw gc3t
+Xbit_9_21 wwl_9 wbl_21 rwl_9 rbl_21 vss vnw gc3t
+Xbit_9_22 wwl_9 wbl_22 rwl_9 rbl_22 vss vnw gc3t
+Xbit_9_23 wwl_9 wbl_23 rwl_9 rbl_23 vss vnw gc3t
+Xbit_9_24 wwl_9 wbl_24 rwl_9 rbl_24 vss vnw gc3t
+Xbit_9_25 wwl_9 wbl_25 rwl_9 rbl_25 vss vnw gc3t
+Xbit_9_26 wwl_9 wbl_26 rwl_9 rbl_26 vss vnw gc3t
+Xbit_9_27 wwl_9 wbl_27 rwl_9 rbl_27 vss vnw gc3t
+Xbit_9_28 wwl_9 wbl_28 rwl_9 rbl_28 vss vnw gc3t
+Xbit_9_29 wwl_9 wbl_29 rwl_9 rbl_29 vss vnw gc3t
+Xbit_9_30 wwl_9 wbl_30 rwl_9 rbl_30 vss vnw gc3t
+Xbit_9_31 wwl_9 wbl_31 rwl_9 rbl_31 vss vnw gc3t
+Xbit_9_32 wwl_9 wbl_32 rwl_9 rbl_32 vss vnw gc3t
+Xbit_9_33 wwl_9 wbl_33 rwl_9 rbl_33 vss vnw gc3t
+Xbit_9_34 wwl_9 wbl_34 rwl_9 rbl_34 vss vnw gc3t
+Xbit_9_35 wwl_9 wbl_35 rwl_9 rbl_35 vss vnw gc3t
+Xbit_9_36 wwl_9 wbl_36 rwl_9 rbl_36 vss vnw gc3t
+Xbit_9_37 wwl_9 wbl_37 rwl_9 rbl_37 vss vnw gc3t
+Xbit_9_38 wwl_9 wbl_38 rwl_9 rbl_38 vss vnw gc3t
+Xbit_9_39 wwl_9 wbl_39 rwl_9 rbl_39 vss vnw gc3t
+Xbit_9_40 wwl_9 wbl_40 rwl_9 rbl_40 vss vnw gc3t
+Xbit_9_41 wwl_9 wbl_41 rwl_9 rbl_41 vss vnw gc3t
+Xbit_9_42 wwl_9 wbl_42 rwl_9 rbl_42 vss vnw gc3t
+Xbit_9_43 wwl_9 wbl_43 rwl_9 rbl_43 vss vnw gc3t
+Xbit_9_44 wwl_9 wbl_44 rwl_9 rbl_44 vss vnw gc3t
+Xbit_9_45 wwl_9 wbl_45 rwl_9 rbl_45 vss vnw gc3t
+Xbit_9_46 wwl_9 wbl_46 rwl_9 rbl_46 vss vnw gc3t
+Xbit_9_47 wwl_9 wbl_47 rwl_9 rbl_47 vss vnw gc3t
+Xbit_9_48 wwl_9 wbl_48 rwl_9 rbl_48 vss vnw gc3t
+Xbit_9_49 wwl_9 wbl_49 rwl_9 rbl_49 vss vnw gc3t
+Xbit_9_50 wwl_9 wbl_50 rwl_9 rbl_50 vss vnw gc3t
+Xbit_9_51 wwl_9 wbl_51 rwl_9 rbl_51 vss vnw gc3t
+Xbit_9_52 wwl_9 wbl_52 rwl_9 rbl_52 vss vnw gc3t
+Xbit_9_53 wwl_9 wbl_53 rwl_9 rbl_53 vss vnw gc3t
+Xbit_9_54 wwl_9 wbl_54 rwl_9 rbl_54 vss vnw gc3t
+Xbit_9_55 wwl_9 wbl_55 rwl_9 rbl_55 vss vnw gc3t
+Xrep_9 wwl_9 wbl_rep rwl_9 rbl_rep vss vnw gc3t_rep
+Xbit_10_0 wwl_10 wbl_0 rwl_10 rbl_0 vss vnw gc3t
+Xbit_10_1 wwl_10 wbl_1 rwl_10 rbl_1 vss vnw gc3t
+Xbit_10_2 wwl_10 wbl_2 rwl_10 rbl_2 vss vnw gc3t
+Xbit_10_3 wwl_10 wbl_3 rwl_10 rbl_3 vss vnw gc3t
+Xbit_10_4 wwl_10 wbl_4 rwl_10 rbl_4 vss vnw gc3t
+Xbit_10_5 wwl_10 wbl_5 rwl_10 rbl_5 vss vnw gc3t
+Xbit_10_6 wwl_10 wbl_6 rwl_10 rbl_6 vss vnw gc3t
+Xbit_10_7 wwl_10 wbl_7 rwl_10 rbl_7 vss vnw gc3t
+Xbit_10_8 wwl_10 wbl_8 rwl_10 rbl_8 vss vnw gc3t
+Xbit_10_9 wwl_10 wbl_9 rwl_10 rbl_9 vss vnw gc3t
+Xbit_10_10 wwl_10 wbl_10 rwl_10 rbl_10 vss vnw gc3t
+Xbit_10_11 wwl_10 wbl_11 rwl_10 rbl_11 vss vnw gc3t
+Xbit_10_12 wwl_10 wbl_12 rwl_10 rbl_12 vss vnw gc3t
+Xbit_10_13 wwl_10 wbl_13 rwl_10 rbl_13 vss vnw gc3t
+Xbit_10_14 wwl_10 wbl_14 rwl_10 rbl_14 vss vnw gc3t
+Xbit_10_15 wwl_10 wbl_15 rwl_10 rbl_15 vss vnw gc3t
+Xbit_10_16 wwl_10 wbl_16 rwl_10 rbl_16 vss vnw gc3t
+Xbit_10_17 wwl_10 wbl_17 rwl_10 rbl_17 vss vnw gc3t
+Xbit_10_18 wwl_10 wbl_18 rwl_10 rbl_18 vss vnw gc3t
+Xbit_10_19 wwl_10 wbl_19 rwl_10 rbl_19 vss vnw gc3t
+Xbit_10_20 wwl_10 wbl_20 rwl_10 rbl_20 vss vnw gc3t
+Xbit_10_21 wwl_10 wbl_21 rwl_10 rbl_21 vss vnw gc3t
+Xbit_10_22 wwl_10 wbl_22 rwl_10 rbl_22 vss vnw gc3t
+Xbit_10_23 wwl_10 wbl_23 rwl_10 rbl_23 vss vnw gc3t
+Xbit_10_24 wwl_10 wbl_24 rwl_10 rbl_24 vss vnw gc3t
+Xbit_10_25 wwl_10 wbl_25 rwl_10 rbl_25 vss vnw gc3t
+Xbit_10_26 wwl_10 wbl_26 rwl_10 rbl_26 vss vnw gc3t
+Xbit_10_27 wwl_10 wbl_27 rwl_10 rbl_27 vss vnw gc3t
+Xbit_10_28 wwl_10 wbl_28 rwl_10 rbl_28 vss vnw gc3t
+Xbit_10_29 wwl_10 wbl_29 rwl_10 rbl_29 vss vnw gc3t
+Xbit_10_30 wwl_10 wbl_30 rwl_10 rbl_30 vss vnw gc3t
+Xbit_10_31 wwl_10 wbl_31 rwl_10 rbl_31 vss vnw gc3t
+Xbit_10_32 wwl_10 wbl_32 rwl_10 rbl_32 vss vnw gc3t
+Xbit_10_33 wwl_10 wbl_33 rwl_10 rbl_33 vss vnw gc3t
+Xbit_10_34 wwl_10 wbl_34 rwl_10 rbl_34 vss vnw gc3t
+Xbit_10_35 wwl_10 wbl_35 rwl_10 rbl_35 vss vnw gc3t
+Xbit_10_36 wwl_10 wbl_36 rwl_10 rbl_36 vss vnw gc3t
+Xbit_10_37 wwl_10 wbl_37 rwl_10 rbl_37 vss vnw gc3t
+Xbit_10_38 wwl_10 wbl_38 rwl_10 rbl_38 vss vnw gc3t
+Xbit_10_39 wwl_10 wbl_39 rwl_10 rbl_39 vss vnw gc3t
+Xbit_10_40 wwl_10 wbl_40 rwl_10 rbl_40 vss vnw gc3t
+Xbit_10_41 wwl_10 wbl_41 rwl_10 rbl_41 vss vnw gc3t
+Xbit_10_42 wwl_10 wbl_42 rwl_10 rbl_42 vss vnw gc3t
+Xbit_10_43 wwl_10 wbl_43 rwl_10 rbl_43 vss vnw gc3t
+Xbit_10_44 wwl_10 wbl_44 rwl_10 rbl_44 vss vnw gc3t
+Xbit_10_45 wwl_10 wbl_45 rwl_10 rbl_45 vss vnw gc3t
+Xbit_10_46 wwl_10 wbl_46 rwl_10 rbl_46 vss vnw gc3t
+Xbit_10_47 wwl_10 wbl_47 rwl_10 rbl_47 vss vnw gc3t
+Xbit_10_48 wwl_10 wbl_48 rwl_10 rbl_48 vss vnw gc3t
+Xbit_10_49 wwl_10 wbl_49 rwl_10 rbl_49 vss vnw gc3t
+Xbit_10_50 wwl_10 wbl_50 rwl_10 rbl_50 vss vnw gc3t
+Xbit_10_51 wwl_10 wbl_51 rwl_10 rbl_51 vss vnw gc3t
+Xbit_10_52 wwl_10 wbl_52 rwl_10 rbl_52 vss vnw gc3t
+Xbit_10_53 wwl_10 wbl_53 rwl_10 rbl_53 vss vnw gc3t
+Xbit_10_54 wwl_10 wbl_54 rwl_10 rbl_54 vss vnw gc3t
+Xbit_10_55 wwl_10 wbl_55 rwl_10 rbl_55 vss vnw gc3t
+Xrep_10 wwl_10 wbl_rep rwl_10 rbl_rep vss vnw gc3t_rep
+Xbit_11_0 wwl_11 wbl_0 rwl_11 rbl_0 vss vnw gc3t
+Xbit_11_1 wwl_11 wbl_1 rwl_11 rbl_1 vss vnw gc3t
+Xbit_11_2 wwl_11 wbl_2 rwl_11 rbl_2 vss vnw gc3t
+Xbit_11_3 wwl_11 wbl_3 rwl_11 rbl_3 vss vnw gc3t
+Xbit_11_4 wwl_11 wbl_4 rwl_11 rbl_4 vss vnw gc3t
+Xbit_11_5 wwl_11 wbl_5 rwl_11 rbl_5 vss vnw gc3t
+Xbit_11_6 wwl_11 wbl_6 rwl_11 rbl_6 vss vnw gc3t
+Xbit_11_7 wwl_11 wbl_7 rwl_11 rbl_7 vss vnw gc3t
+Xbit_11_8 wwl_11 wbl_8 rwl_11 rbl_8 vss vnw gc3t
+Xbit_11_9 wwl_11 wbl_9 rwl_11 rbl_9 vss vnw gc3t
+Xbit_11_10 wwl_11 wbl_10 rwl_11 rbl_10 vss vnw gc3t
+Xbit_11_11 wwl_11 wbl_11 rwl_11 rbl_11 vss vnw gc3t
+Xbit_11_12 wwl_11 wbl_12 rwl_11 rbl_12 vss vnw gc3t
+Xbit_11_13 wwl_11 wbl_13 rwl_11 rbl_13 vss vnw gc3t
+Xbit_11_14 wwl_11 wbl_14 rwl_11 rbl_14 vss vnw gc3t
+Xbit_11_15 wwl_11 wbl_15 rwl_11 rbl_15 vss vnw gc3t
+Xbit_11_16 wwl_11 wbl_16 rwl_11 rbl_16 vss vnw gc3t
+Xbit_11_17 wwl_11 wbl_17 rwl_11 rbl_17 vss vnw gc3t
+Xbit_11_18 wwl_11 wbl_18 rwl_11 rbl_18 vss vnw gc3t
+Xbit_11_19 wwl_11 wbl_19 rwl_11 rbl_19 vss vnw gc3t
+Xbit_11_20 wwl_11 wbl_20 rwl_11 rbl_20 vss vnw gc3t
+Xbit_11_21 wwl_11 wbl_21 rwl_11 rbl_21 vss vnw gc3t
+Xbit_11_22 wwl_11 wbl_22 rwl_11 rbl_22 vss vnw gc3t
+Xbit_11_23 wwl_11 wbl_23 rwl_11 rbl_23 vss vnw gc3t
+Xbit_11_24 wwl_11 wbl_24 rwl_11 rbl_24 vss vnw gc3t
+Xbit_11_25 wwl_11 wbl_25 rwl_11 rbl_25 vss vnw gc3t
+Xbit_11_26 wwl_11 wbl_26 rwl_11 rbl_26 vss vnw gc3t
+Xbit_11_27 wwl_11 wbl_27 rwl_11 rbl_27 vss vnw gc3t
+Xbit_11_28 wwl_11 wbl_28 rwl_11 rbl_28 vss vnw gc3t
+Xbit_11_29 wwl_11 wbl_29 rwl_11 rbl_29 vss vnw gc3t
+Xbit_11_30 wwl_11 wbl_30 rwl_11 rbl_30 vss vnw gc3t
+Xbit_11_31 wwl_11 wbl_31 rwl_11 rbl_31 vss vnw gc3t
+Xbit_11_32 wwl_11 wbl_32 rwl_11 rbl_32 vss vnw gc3t
+Xbit_11_33 wwl_11 wbl_33 rwl_11 rbl_33 vss vnw gc3t
+Xbit_11_34 wwl_11 wbl_34 rwl_11 rbl_34 vss vnw gc3t
+Xbit_11_35 wwl_11 wbl_35 rwl_11 rbl_35 vss vnw gc3t
+Xbit_11_36 wwl_11 wbl_36 rwl_11 rbl_36 vss vnw gc3t
+Xbit_11_37 wwl_11 wbl_37 rwl_11 rbl_37 vss vnw gc3t
+Xbit_11_38 wwl_11 wbl_38 rwl_11 rbl_38 vss vnw gc3t
+Xbit_11_39 wwl_11 wbl_39 rwl_11 rbl_39 vss vnw gc3t
+Xbit_11_40 wwl_11 wbl_40 rwl_11 rbl_40 vss vnw gc3t
+Xbit_11_41 wwl_11 wbl_41 rwl_11 rbl_41 vss vnw gc3t
+Xbit_11_42 wwl_11 wbl_42 rwl_11 rbl_42 vss vnw gc3t
+Xbit_11_43 wwl_11 wbl_43 rwl_11 rbl_43 vss vnw gc3t
+Xbit_11_44 wwl_11 wbl_44 rwl_11 rbl_44 vss vnw gc3t
+Xbit_11_45 wwl_11 wbl_45 rwl_11 rbl_45 vss vnw gc3t
+Xbit_11_46 wwl_11 wbl_46 rwl_11 rbl_46 vss vnw gc3t
+Xbit_11_47 wwl_11 wbl_47 rwl_11 rbl_47 vss vnw gc3t
+Xbit_11_48 wwl_11 wbl_48 rwl_11 rbl_48 vss vnw gc3t
+Xbit_11_49 wwl_11 wbl_49 rwl_11 rbl_49 vss vnw gc3t
+Xbit_11_50 wwl_11 wbl_50 rwl_11 rbl_50 vss vnw gc3t
+Xbit_11_51 wwl_11 wbl_51 rwl_11 rbl_51 vss vnw gc3t
+Xbit_11_52 wwl_11 wbl_52 rwl_11 rbl_52 vss vnw gc3t
+Xbit_11_53 wwl_11 wbl_53 rwl_11 rbl_53 vss vnw gc3t
+Xbit_11_54 wwl_11 wbl_54 rwl_11 rbl_54 vss vnw gc3t
+Xbit_11_55 wwl_11 wbl_55 rwl_11 rbl_55 vss vnw gc3t
+Xrep_11 wwl_11 wbl_rep rwl_11 rbl_rep vss vnw gc3t_rep
+Xbit_12_0 wwl_12 wbl_0 rwl_12 rbl_0 vss vnw gc3t
+Xbit_12_1 wwl_12 wbl_1 rwl_12 rbl_1 vss vnw gc3t
+Xbit_12_2 wwl_12 wbl_2 rwl_12 rbl_2 vss vnw gc3t
+Xbit_12_3 wwl_12 wbl_3 rwl_12 rbl_3 vss vnw gc3t
+Xbit_12_4 wwl_12 wbl_4 rwl_12 rbl_4 vss vnw gc3t
+Xbit_12_5 wwl_12 wbl_5 rwl_12 rbl_5 vss vnw gc3t
+Xbit_12_6 wwl_12 wbl_6 rwl_12 rbl_6 vss vnw gc3t
+Xbit_12_7 wwl_12 wbl_7 rwl_12 rbl_7 vss vnw gc3t
+Xbit_12_8 wwl_12 wbl_8 rwl_12 rbl_8 vss vnw gc3t
+Xbit_12_9 wwl_12 wbl_9 rwl_12 rbl_9 vss vnw gc3t
+Xbit_12_10 wwl_12 wbl_10 rwl_12 rbl_10 vss vnw gc3t
+Xbit_12_11 wwl_12 wbl_11 rwl_12 rbl_11 vss vnw gc3t
+Xbit_12_12 wwl_12 wbl_12 rwl_12 rbl_12 vss vnw gc3t
+Xbit_12_13 wwl_12 wbl_13 rwl_12 rbl_13 vss vnw gc3t
+Xbit_12_14 wwl_12 wbl_14 rwl_12 rbl_14 vss vnw gc3t
+Xbit_12_15 wwl_12 wbl_15 rwl_12 rbl_15 vss vnw gc3t
+Xbit_12_16 wwl_12 wbl_16 rwl_12 rbl_16 vss vnw gc3t
+Xbit_12_17 wwl_12 wbl_17 rwl_12 rbl_17 vss vnw gc3t
+Xbit_12_18 wwl_12 wbl_18 rwl_12 rbl_18 vss vnw gc3t
+Xbit_12_19 wwl_12 wbl_19 rwl_12 rbl_19 vss vnw gc3t
+Xbit_12_20 wwl_12 wbl_20 rwl_12 rbl_20 vss vnw gc3t
+Xbit_12_21 wwl_12 wbl_21 rwl_12 rbl_21 vss vnw gc3t
+Xbit_12_22 wwl_12 wbl_22 rwl_12 rbl_22 vss vnw gc3t
+Xbit_12_23 wwl_12 wbl_23 rwl_12 rbl_23 vss vnw gc3t
+Xbit_12_24 wwl_12 wbl_24 rwl_12 rbl_24 vss vnw gc3t
+Xbit_12_25 wwl_12 wbl_25 rwl_12 rbl_25 vss vnw gc3t
+Xbit_12_26 wwl_12 wbl_26 rwl_12 rbl_26 vss vnw gc3t
+Xbit_12_27 wwl_12 wbl_27 rwl_12 rbl_27 vss vnw gc3t
+Xbit_12_28 wwl_12 wbl_28 rwl_12 rbl_28 vss vnw gc3t
+Xbit_12_29 wwl_12 wbl_29 rwl_12 rbl_29 vss vnw gc3t
+Xbit_12_30 wwl_12 wbl_30 rwl_12 rbl_30 vss vnw gc3t
+Xbit_12_31 wwl_12 wbl_31 rwl_12 rbl_31 vss vnw gc3t
+Xbit_12_32 wwl_12 wbl_32 rwl_12 rbl_32 vss vnw gc3t
+Xbit_12_33 wwl_12 wbl_33 rwl_12 rbl_33 vss vnw gc3t
+Xbit_12_34 wwl_12 wbl_34 rwl_12 rbl_34 vss vnw gc3t
+Xbit_12_35 wwl_12 wbl_35 rwl_12 rbl_35 vss vnw gc3t
+Xbit_12_36 wwl_12 wbl_36 rwl_12 rbl_36 vss vnw gc3t
+Xbit_12_37 wwl_12 wbl_37 rwl_12 rbl_37 vss vnw gc3t
+Xbit_12_38 wwl_12 wbl_38 rwl_12 rbl_38 vss vnw gc3t
+Xbit_12_39 wwl_12 wbl_39 rwl_12 rbl_39 vss vnw gc3t
+Xbit_12_40 wwl_12 wbl_40 rwl_12 rbl_40 vss vnw gc3t
+Xbit_12_41 wwl_12 wbl_41 rwl_12 rbl_41 vss vnw gc3t
+Xbit_12_42 wwl_12 wbl_42 rwl_12 rbl_42 vss vnw gc3t
+Xbit_12_43 wwl_12 wbl_43 rwl_12 rbl_43 vss vnw gc3t
+Xbit_12_44 wwl_12 wbl_44 rwl_12 rbl_44 vss vnw gc3t
+Xbit_12_45 wwl_12 wbl_45 rwl_12 rbl_45 vss vnw gc3t
+Xbit_12_46 wwl_12 wbl_46 rwl_12 rbl_46 vss vnw gc3t
+Xbit_12_47 wwl_12 wbl_47 rwl_12 rbl_47 vss vnw gc3t
+Xbit_12_48 wwl_12 wbl_48 rwl_12 rbl_48 vss vnw gc3t
+Xbit_12_49 wwl_12 wbl_49 rwl_12 rbl_49 vss vnw gc3t
+Xbit_12_50 wwl_12 wbl_50 rwl_12 rbl_50 vss vnw gc3t
+Xbit_12_51 wwl_12 wbl_51 rwl_12 rbl_51 vss vnw gc3t
+Xbit_12_52 wwl_12 wbl_52 rwl_12 rbl_52 vss vnw gc3t
+Xbit_12_53 wwl_12 wbl_53 rwl_12 rbl_53 vss vnw gc3t
+Xbit_12_54 wwl_12 wbl_54 rwl_12 rbl_54 vss vnw gc3t
+Xbit_12_55 wwl_12 wbl_55 rwl_12 rbl_55 vss vnw gc3t
+Xrep_12 wwl_12 wbl_rep rwl_12 rbl_rep vss vnw gc3t_rep
+Xbit_13_0 wwl_13 wbl_0 rwl_13 rbl_0 vss vnw gc3t
+Xbit_13_1 wwl_13 wbl_1 rwl_13 rbl_1 vss vnw gc3t
+Xbit_13_2 wwl_13 wbl_2 rwl_13 rbl_2 vss vnw gc3t
+Xbit_13_3 wwl_13 wbl_3 rwl_13 rbl_3 vss vnw gc3t
+Xbit_13_4 wwl_13 wbl_4 rwl_13 rbl_4 vss vnw gc3t
+Xbit_13_5 wwl_13 wbl_5 rwl_13 rbl_5 vss vnw gc3t
+Xbit_13_6 wwl_13 wbl_6 rwl_13 rbl_6 vss vnw gc3t
+Xbit_13_7 wwl_13 wbl_7 rwl_13 rbl_7 vss vnw gc3t
+Xbit_13_8 wwl_13 wbl_8 rwl_13 rbl_8 vss vnw gc3t
+Xbit_13_9 wwl_13 wbl_9 rwl_13 rbl_9 vss vnw gc3t
+Xbit_13_10 wwl_13 wbl_10 rwl_13 rbl_10 vss vnw gc3t
+Xbit_13_11 wwl_13 wbl_11 rwl_13 rbl_11 vss vnw gc3t
+Xbit_13_12 wwl_13 wbl_12 rwl_13 rbl_12 vss vnw gc3t
+Xbit_13_13 wwl_13 wbl_13 rwl_13 rbl_13 vss vnw gc3t
+Xbit_13_14 wwl_13 wbl_14 rwl_13 rbl_14 vss vnw gc3t
+Xbit_13_15 wwl_13 wbl_15 rwl_13 rbl_15 vss vnw gc3t
+Xbit_13_16 wwl_13 wbl_16 rwl_13 rbl_16 vss vnw gc3t
+Xbit_13_17 wwl_13 wbl_17 rwl_13 rbl_17 vss vnw gc3t
+Xbit_13_18 wwl_13 wbl_18 rwl_13 rbl_18 vss vnw gc3t
+Xbit_13_19 wwl_13 wbl_19 rwl_13 rbl_19 vss vnw gc3t
+Xbit_13_20 wwl_13 wbl_20 rwl_13 rbl_20 vss vnw gc3t
+Xbit_13_21 wwl_13 wbl_21 rwl_13 rbl_21 vss vnw gc3t
+Xbit_13_22 wwl_13 wbl_22 rwl_13 rbl_22 vss vnw gc3t
+Xbit_13_23 wwl_13 wbl_23 rwl_13 rbl_23 vss vnw gc3t
+Xbit_13_24 wwl_13 wbl_24 rwl_13 rbl_24 vss vnw gc3t
+Xbit_13_25 wwl_13 wbl_25 rwl_13 rbl_25 vss vnw gc3t
+Xbit_13_26 wwl_13 wbl_26 rwl_13 rbl_26 vss vnw gc3t
+Xbit_13_27 wwl_13 wbl_27 rwl_13 rbl_27 vss vnw gc3t
+Xbit_13_28 wwl_13 wbl_28 rwl_13 rbl_28 vss vnw gc3t
+Xbit_13_29 wwl_13 wbl_29 rwl_13 rbl_29 vss vnw gc3t
+Xbit_13_30 wwl_13 wbl_30 rwl_13 rbl_30 vss vnw gc3t
+Xbit_13_31 wwl_13 wbl_31 rwl_13 rbl_31 vss vnw gc3t
+Xbit_13_32 wwl_13 wbl_32 rwl_13 rbl_32 vss vnw gc3t
+Xbit_13_33 wwl_13 wbl_33 rwl_13 rbl_33 vss vnw gc3t
+Xbit_13_34 wwl_13 wbl_34 rwl_13 rbl_34 vss vnw gc3t
+Xbit_13_35 wwl_13 wbl_35 rwl_13 rbl_35 vss vnw gc3t
+Xbit_13_36 wwl_13 wbl_36 rwl_13 rbl_36 vss vnw gc3t
+Xbit_13_37 wwl_13 wbl_37 rwl_13 rbl_37 vss vnw gc3t
+Xbit_13_38 wwl_13 wbl_38 rwl_13 rbl_38 vss vnw gc3t
+Xbit_13_39 wwl_13 wbl_39 rwl_13 rbl_39 vss vnw gc3t
+Xbit_13_40 wwl_13 wbl_40 rwl_13 rbl_40 vss vnw gc3t
+Xbit_13_41 wwl_13 wbl_41 rwl_13 rbl_41 vss vnw gc3t
+Xbit_13_42 wwl_13 wbl_42 rwl_13 rbl_42 vss vnw gc3t
+Xbit_13_43 wwl_13 wbl_43 rwl_13 rbl_43 vss vnw gc3t
+Xbit_13_44 wwl_13 wbl_44 rwl_13 rbl_44 vss vnw gc3t
+Xbit_13_45 wwl_13 wbl_45 rwl_13 rbl_45 vss vnw gc3t
+Xbit_13_46 wwl_13 wbl_46 rwl_13 rbl_46 vss vnw gc3t
+Xbit_13_47 wwl_13 wbl_47 rwl_13 rbl_47 vss vnw gc3t
+Xbit_13_48 wwl_13 wbl_48 rwl_13 rbl_48 vss vnw gc3t
+Xbit_13_49 wwl_13 wbl_49 rwl_13 rbl_49 vss vnw gc3t
+Xbit_13_50 wwl_13 wbl_50 rwl_13 rbl_50 vss vnw gc3t
+Xbit_13_51 wwl_13 wbl_51 rwl_13 rbl_51 vss vnw gc3t
+Xbit_13_52 wwl_13 wbl_52 rwl_13 rbl_52 vss vnw gc3t
+Xbit_13_53 wwl_13 wbl_53 rwl_13 rbl_53 vss vnw gc3t
+Xbit_13_54 wwl_13 wbl_54 rwl_13 rbl_54 vss vnw gc3t
+Xbit_13_55 wwl_13 wbl_55 rwl_13 rbl_55 vss vnw gc3t
+Xrep_13 wwl_13 wbl_rep rwl_13 rbl_rep vss vnw gc3t_rep
+Xbit_14_0 wwl_14 wbl_0 rwl_14 rbl_0 vss vnw gc3t
+Xbit_14_1 wwl_14 wbl_1 rwl_14 rbl_1 vss vnw gc3t
+Xbit_14_2 wwl_14 wbl_2 rwl_14 rbl_2 vss vnw gc3t
+Xbit_14_3 wwl_14 wbl_3 rwl_14 rbl_3 vss vnw gc3t
+Xbit_14_4 wwl_14 wbl_4 rwl_14 rbl_4 vss vnw gc3t
+Xbit_14_5 wwl_14 wbl_5 rwl_14 rbl_5 vss vnw gc3t
+Xbit_14_6 wwl_14 wbl_6 rwl_14 rbl_6 vss vnw gc3t
+Xbit_14_7 wwl_14 wbl_7 rwl_14 rbl_7 vss vnw gc3t
+Xbit_14_8 wwl_14 wbl_8 rwl_14 rbl_8 vss vnw gc3t
+Xbit_14_9 wwl_14 wbl_9 rwl_14 rbl_9 vss vnw gc3t
+Xbit_14_10 wwl_14 wbl_10 rwl_14 rbl_10 vss vnw gc3t
+Xbit_14_11 wwl_14 wbl_11 rwl_14 rbl_11 vss vnw gc3t
+Xbit_14_12 wwl_14 wbl_12 rwl_14 rbl_12 vss vnw gc3t
+Xbit_14_13 wwl_14 wbl_13 rwl_14 rbl_13 vss vnw gc3t
+Xbit_14_14 wwl_14 wbl_14 rwl_14 rbl_14 vss vnw gc3t
+Xbit_14_15 wwl_14 wbl_15 rwl_14 rbl_15 vss vnw gc3t
+Xbit_14_16 wwl_14 wbl_16 rwl_14 rbl_16 vss vnw gc3t
+Xbit_14_17 wwl_14 wbl_17 rwl_14 rbl_17 vss vnw gc3t
+Xbit_14_18 wwl_14 wbl_18 rwl_14 rbl_18 vss vnw gc3t
+Xbit_14_19 wwl_14 wbl_19 rwl_14 rbl_19 vss vnw gc3t
+Xbit_14_20 wwl_14 wbl_20 rwl_14 rbl_20 vss vnw gc3t
+Xbit_14_21 wwl_14 wbl_21 rwl_14 rbl_21 vss vnw gc3t
+Xbit_14_22 wwl_14 wbl_22 rwl_14 rbl_22 vss vnw gc3t
+Xbit_14_23 wwl_14 wbl_23 rwl_14 rbl_23 vss vnw gc3t
+Xbit_14_24 wwl_14 wbl_24 rwl_14 rbl_24 vss vnw gc3t
+Xbit_14_25 wwl_14 wbl_25 rwl_14 rbl_25 vss vnw gc3t
+Xbit_14_26 wwl_14 wbl_26 rwl_14 rbl_26 vss vnw gc3t
+Xbit_14_27 wwl_14 wbl_27 rwl_14 rbl_27 vss vnw gc3t
+Xbit_14_28 wwl_14 wbl_28 rwl_14 rbl_28 vss vnw gc3t
+Xbit_14_29 wwl_14 wbl_29 rwl_14 rbl_29 vss vnw gc3t
+Xbit_14_30 wwl_14 wbl_30 rwl_14 rbl_30 vss vnw gc3t
+Xbit_14_31 wwl_14 wbl_31 rwl_14 rbl_31 vss vnw gc3t
+Xbit_14_32 wwl_14 wbl_32 rwl_14 rbl_32 vss vnw gc3t
+Xbit_14_33 wwl_14 wbl_33 rwl_14 rbl_33 vss vnw gc3t
+Xbit_14_34 wwl_14 wbl_34 rwl_14 rbl_34 vss vnw gc3t
+Xbit_14_35 wwl_14 wbl_35 rwl_14 rbl_35 vss vnw gc3t
+Xbit_14_36 wwl_14 wbl_36 rwl_14 rbl_36 vss vnw gc3t
+Xbit_14_37 wwl_14 wbl_37 rwl_14 rbl_37 vss vnw gc3t
+Xbit_14_38 wwl_14 wbl_38 rwl_14 rbl_38 vss vnw gc3t
+Xbit_14_39 wwl_14 wbl_39 rwl_14 rbl_39 vss vnw gc3t
+Xbit_14_40 wwl_14 wbl_40 rwl_14 rbl_40 vss vnw gc3t
+Xbit_14_41 wwl_14 wbl_41 rwl_14 rbl_41 vss vnw gc3t
+Xbit_14_42 wwl_14 wbl_42 rwl_14 rbl_42 vss vnw gc3t
+Xbit_14_43 wwl_14 wbl_43 rwl_14 rbl_43 vss vnw gc3t
+Xbit_14_44 wwl_14 wbl_44 rwl_14 rbl_44 vss vnw gc3t
+Xbit_14_45 wwl_14 wbl_45 rwl_14 rbl_45 vss vnw gc3t
+Xbit_14_46 wwl_14 wbl_46 rwl_14 rbl_46 vss vnw gc3t
+Xbit_14_47 wwl_14 wbl_47 rwl_14 rbl_47 vss vnw gc3t
+Xbit_14_48 wwl_14 wbl_48 rwl_14 rbl_48 vss vnw gc3t
+Xbit_14_49 wwl_14 wbl_49 rwl_14 rbl_49 vss vnw gc3t
+Xbit_14_50 wwl_14 wbl_50 rwl_14 rbl_50 vss vnw gc3t
+Xbit_14_51 wwl_14 wbl_51 rwl_14 rbl_51 vss vnw gc3t
+Xbit_14_52 wwl_14 wbl_52 rwl_14 rbl_52 vss vnw gc3t
+Xbit_14_53 wwl_14 wbl_53 rwl_14 rbl_53 vss vnw gc3t
+Xbit_14_54 wwl_14 wbl_54 rwl_14 rbl_54 vss vnw gc3t
+Xbit_14_55 wwl_14 wbl_55 rwl_14 rbl_55 vss vnw gc3t
+Xrep_14 wwl_14 wbl_rep rwl_14 rbl_rep vss vnw gc3t_rep
+Xbit_15_0 wwl_15 wbl_0 rwl_15 rbl_0 vss vnw gc3t
+Xbit_15_1 wwl_15 wbl_1 rwl_15 rbl_1 vss vnw gc3t
+Xbit_15_2 wwl_15 wbl_2 rwl_15 rbl_2 vss vnw gc3t
+Xbit_15_3 wwl_15 wbl_3 rwl_15 rbl_3 vss vnw gc3t
+Xbit_15_4 wwl_15 wbl_4 rwl_15 rbl_4 vss vnw gc3t
+Xbit_15_5 wwl_15 wbl_5 rwl_15 rbl_5 vss vnw gc3t
+Xbit_15_6 wwl_15 wbl_6 rwl_15 rbl_6 vss vnw gc3t
+Xbit_15_7 wwl_15 wbl_7 rwl_15 rbl_7 vss vnw gc3t
+Xbit_15_8 wwl_15 wbl_8 rwl_15 rbl_8 vss vnw gc3t
+Xbit_15_9 wwl_15 wbl_9 rwl_15 rbl_9 vss vnw gc3t
+Xbit_15_10 wwl_15 wbl_10 rwl_15 rbl_10 vss vnw gc3t
+Xbit_15_11 wwl_15 wbl_11 rwl_15 rbl_11 vss vnw gc3t
+Xbit_15_12 wwl_15 wbl_12 rwl_15 rbl_12 vss vnw gc3t
+Xbit_15_13 wwl_15 wbl_13 rwl_15 rbl_13 vss vnw gc3t
+Xbit_15_14 wwl_15 wbl_14 rwl_15 rbl_14 vss vnw gc3t
+Xbit_15_15 wwl_15 wbl_15 rwl_15 rbl_15 vss vnw gc3t
+Xbit_15_16 wwl_15 wbl_16 rwl_15 rbl_16 vss vnw gc3t
+Xbit_15_17 wwl_15 wbl_17 rwl_15 rbl_17 vss vnw gc3t
+Xbit_15_18 wwl_15 wbl_18 rwl_15 rbl_18 vss vnw gc3t
+Xbit_15_19 wwl_15 wbl_19 rwl_15 rbl_19 vss vnw gc3t
+Xbit_15_20 wwl_15 wbl_20 rwl_15 rbl_20 vss vnw gc3t
+Xbit_15_21 wwl_15 wbl_21 rwl_15 rbl_21 vss vnw gc3t
+Xbit_15_22 wwl_15 wbl_22 rwl_15 rbl_22 vss vnw gc3t
+Xbit_15_23 wwl_15 wbl_23 rwl_15 rbl_23 vss vnw gc3t
+Xbit_15_24 wwl_15 wbl_24 rwl_15 rbl_24 vss vnw gc3t
+Xbit_15_25 wwl_15 wbl_25 rwl_15 rbl_25 vss vnw gc3t
+Xbit_15_26 wwl_15 wbl_26 rwl_15 rbl_26 vss vnw gc3t
+Xbit_15_27 wwl_15 wbl_27 rwl_15 rbl_27 vss vnw gc3t
+Xbit_15_28 wwl_15 wbl_28 rwl_15 rbl_28 vss vnw gc3t
+Xbit_15_29 wwl_15 wbl_29 rwl_15 rbl_29 vss vnw gc3t
+Xbit_15_30 wwl_15 wbl_30 rwl_15 rbl_30 vss vnw gc3t
+Xbit_15_31 wwl_15 wbl_31 rwl_15 rbl_31 vss vnw gc3t
+Xbit_15_32 wwl_15 wbl_32 rwl_15 rbl_32 vss vnw gc3t
+Xbit_15_33 wwl_15 wbl_33 rwl_15 rbl_33 vss vnw gc3t
+Xbit_15_34 wwl_15 wbl_34 rwl_15 rbl_34 vss vnw gc3t
+Xbit_15_35 wwl_15 wbl_35 rwl_15 rbl_35 vss vnw gc3t
+Xbit_15_36 wwl_15 wbl_36 rwl_15 rbl_36 vss vnw gc3t
+Xbit_15_37 wwl_15 wbl_37 rwl_15 rbl_37 vss vnw gc3t
+Xbit_15_38 wwl_15 wbl_38 rwl_15 rbl_38 vss vnw gc3t
+Xbit_15_39 wwl_15 wbl_39 rwl_15 rbl_39 vss vnw gc3t
+Xbit_15_40 wwl_15 wbl_40 rwl_15 rbl_40 vss vnw gc3t
+Xbit_15_41 wwl_15 wbl_41 rwl_15 rbl_41 vss vnw gc3t
+Xbit_15_42 wwl_15 wbl_42 rwl_15 rbl_42 vss vnw gc3t
+Xbit_15_43 wwl_15 wbl_43 rwl_15 rbl_43 vss vnw gc3t
+Xbit_15_44 wwl_15 wbl_44 rwl_15 rbl_44 vss vnw gc3t
+Xbit_15_45 wwl_15 wbl_45 rwl_15 rbl_45 vss vnw gc3t
+Xbit_15_46 wwl_15 wbl_46 rwl_15 rbl_46 vss vnw gc3t
+Xbit_15_47 wwl_15 wbl_47 rwl_15 rbl_47 vss vnw gc3t
+Xbit_15_48 wwl_15 wbl_48 rwl_15 rbl_48 vss vnw gc3t
+Xbit_15_49 wwl_15 wbl_49 rwl_15 rbl_49 vss vnw gc3t
+Xbit_15_50 wwl_15 wbl_50 rwl_15 rbl_50 vss vnw gc3t
+Xbit_15_51 wwl_15 wbl_51 rwl_15 rbl_51 vss vnw gc3t
+Xbit_15_52 wwl_15 wbl_52 rwl_15 rbl_52 vss vnw gc3t
+Xbit_15_53 wwl_15 wbl_53 rwl_15 rbl_53 vss vnw gc3t
+Xbit_15_54 wwl_15 wbl_54 rwl_15 rbl_54 vss vnw gc3t
+Xbit_15_55 wwl_15 wbl_55 rwl_15 rbl_55 vss vnw gc3t
+Xrep_15 wwl_15 wbl_rep rwl_15 rbl_rep vss vnw gc3t_rep
+.ends
+
+.subckt gc_inv a y vdd vss
+Xmp y a vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmn y a vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+.ends
+
+.subckt gc_inv_drv a y vdd vss
+Xmp y a vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xmn y a vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+.ends
+
+.subckt gc_nand2 a b y vdd vss
+Xmpa y a vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmpb y b vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmna y a mid vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+Xmnb mid b vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+.ends
+
+.subckt gc_nand3 a b c y vdd vss
+Xmpa y a vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmpb y b vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmpc y c vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmna y a mid1 vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+Xmnb mid1 b mid2 vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+Xmnc mid2 c vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+.ends
+
+.subckt gc_nor2 a b y vdd vss
+Xmpa y a mid vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmpb mid b vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmna y a vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+Xmnb y b vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+.ends
+
+.subckt gc_nor3 a b c y vdd vss
+Xmpa y a mid1 vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmpb mid1 b mid2 vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmpc mid2 c vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xmna y a vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+Xmnb y b vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+Xmnc y c vss vss sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+.ends
+
+.subckt gc_row_decoder_left addr_0 addr_1 addr_2 addr_3 we re rdy rwl_in_0 wwl_in_1 rwl_in_2 wwl_in_3 rwl_in_4 wwl_in_5 rwl_in_6 wwl_in_7 rwl_in_8 wwl_in_9 rwl_in_10 wwl_in_11 rwl_in_12 wwl_in_13 rwl_in_14 wwl_in_15 vdd vss
+* predecode lines (low bits: L, high bits with enable: H), then one NAND per row
+Xnor3_0 addr_0 addr_1 addr_2 and_addr_0_n_addr_1_n_addr_2_n vdd vss gc_nor3
+Xinv_1 re re_n vdd vss gc_inv
+Xnor3_2 addr_3 re_n rdy and_addr_3_n_re_rdy_n vdd vss gc_nor3
+Xnand_3 and_addr_0_n_addr_1_n_addr_2_n and_addr_3_n_re_rdy_n rwl_in_0 vdd vss gc_nand2
+Xinv_4 addr_0 addr_0_n vdd vss gc_inv
+Xnor3_5 addr_0_n addr_1 addr_2 and_addr_0_addr_1_n_addr_2_n vdd vss gc_nor3
+Xinv_6 we we_n vdd vss gc_inv
+Xnor2_7 addr_3 we_n and_addr_3_n_we vdd vss gc_nor2
+Xnand_8 and_addr_0_addr_1_n_addr_2_n and_addr_3_n_we write_n_1 vdd vss gc_nand2
+Xinv_9 write_n_1 wwl_in_1 vdd vss gc_inv
+Xinv_10 addr_1 addr_1_n vdd vss gc_inv
+Xnor3_11 addr_0 addr_1_n addr_2 and_addr_0_n_addr_1_addr_2_n vdd vss gc_nor3
+Xnand_12 and_addr_0_n_addr_1_addr_2_n and_addr_3_n_re_rdy_n rwl_in_2 vdd vss gc_nand2
+Xnor3_13 addr_0_n addr_1_n addr_2 and_addr_0_addr_1_addr_2_n vdd vss gc_nor3
+Xnand_14 and_addr_0_addr_1_addr_2_n and_addr_3_n_we write_n_3 vdd vss gc_nand2
+Xinv_15 write_n_3 wwl_in_3 vdd vss gc_inv
+Xinv_16 addr_2 addr_2_n vdd vss gc_inv
+Xnor3_17 addr_0 addr_1 addr_2_n and_addr_0_n_addr_1_n_addr_2 vdd vss gc_nor3
+Xnand_18 and_addr_0_n_addr_1_n_addr_2 and_addr_3_n_re_rdy_n rwl_in_4 vdd vss gc_nand2
+Xnor3_19 addr_0_n addr_1 addr_2_n and_addr_0_addr_1_n_addr_2 vdd vss gc_nor3
+Xnand_20 and_addr_0_addr_1_n_addr_2 and_addr_3_n_we write_n_5 vdd vss gc_nand2
+Xinv_21 write_n_5 wwl_in_5 vdd vss gc_inv
+Xnor3_22 addr_0 addr_1_n addr_2_n and_addr_0_n_addr_1_addr_2 vdd vss gc_nor3
+Xnand_23 and_addr_0_n_addr_1_addr_2 and_addr_3_n_re_rdy_n rwl_in_6 vdd vss gc_nand2
+Xnor3_24 addr_0_n addr_1_n addr_2_n and_addr_0_addr_1_addr_2 vdd vss gc_nor3
+Xnand_25 and_addr_0_addr_1_addr_2 and_addr_3_n_we write_n_7 vdd vss gc_nand2
+Xinv_26 write_n_7 wwl_in_7 vdd vss gc_inv
+Xinv_27 addr_3 addr_3_n vdd vss gc_inv
+Xnor3_28 addr_3_n re_n rdy and_addr_3_re_rdy_n vdd vss gc_nor3
+Xnand_29 and_addr_0_n_addr_1_n_addr_2_n and_addr_3_re_rdy_n rwl_in_8 vdd vss gc_nand2
+Xnor2_30 addr_3_n we_n and_addr_3_we vdd vss gc_nor2
+Xnand_31 and_addr_0_addr_1_n_addr_2_n and_addr_3_we write_n_9 vdd vss gc_nand2
+Xinv_32 write_n_9 wwl_in_9 vdd vss gc_inv
+Xnand_33 and_addr_0_n_addr_1_addr_2_n and_addr_3_re_rdy_n rwl_in_10 vdd vss gc_nand2
+Xnand_34 and_addr_0_addr_1_addr_2_n and_addr_3_we write_n_11 vdd vss gc_nand2
+Xinv_35 write_n_11 wwl_in_11 vdd vss gc_inv
+Xnand_36 and_addr_0_n_addr_1_n_addr_2 and_addr_3_re_rdy_n rwl_in_12 vdd vss gc_nand2
+Xnand_37 and_addr_0_addr_1_n_addr_2 and_addr_3_we write_n_13 vdd vss gc_nand2
+Xinv_38 write_n_13 wwl_in_13 vdd vss gc_inv
+Xnand_39 and_addr_0_n_addr_1_addr_2 and_addr_3_re_rdy_n rwl_in_14 vdd vss gc_nand2
+Xnand_40 and_addr_0_addr_1_addr_2 and_addr_3_we write_n_15 vdd vss gc_nand2
+Xinv_41 write_n_15 wwl_in_15 vdd vss gc_inv
+.ends
+
+.subckt gc_row_decoder_right addr_0 addr_1 addr_2 addr_3 we re rdy wwl_in_0 rwl_in_1 wwl_in_2 rwl_in_3 wwl_in_4 rwl_in_5 wwl_in_6 rwl_in_7 wwl_in_8 rwl_in_9 wwl_in_10 rwl_in_11 wwl_in_12 rwl_in_13 wwl_in_14 rwl_in_15 vdd vss
+* predecode lines (low bits: L, high bits with enable: H), then one NAND per row
+Xnor3_0 addr_0 addr_1 addr_2 and_addr_0_n_addr_1_n_addr_2_n vdd vss gc_nor3
+Xinv_1 we we_n vdd vss gc_inv
+Xnor2_2 addr_3 we_n and_addr_3_n_we vdd vss gc_nor2
+Xnand_3 and_addr_0_n_addr_1_n_addr_2_n and_addr_3_n_we write_n_0 vdd vss gc_nand2
+Xinv_4 write_n_0 wwl_in_0 vdd vss gc_inv
+Xinv_5 addr_0 addr_0_n vdd vss gc_inv
+Xnor3_6 addr_0_n addr_1 addr_2 and_addr_0_addr_1_n_addr_2_n vdd vss gc_nor3
+Xinv_7 re re_n vdd vss gc_inv
+Xnor3_8 addr_3 re_n rdy and_addr_3_n_re_rdy_n vdd vss gc_nor3
+Xnand_9 and_addr_0_addr_1_n_addr_2_n and_addr_3_n_re_rdy_n rwl_in_1 vdd vss gc_nand2
+Xinv_10 addr_1 addr_1_n vdd vss gc_inv
+Xnor3_11 addr_0 addr_1_n addr_2 and_addr_0_n_addr_1_addr_2_n vdd vss gc_nor3
+Xnand_12 and_addr_0_n_addr_1_addr_2_n and_addr_3_n_we write_n_2 vdd vss gc_nand2
+Xinv_13 write_n_2 wwl_in_2 vdd vss gc_inv
+Xnor3_14 addr_0_n addr_1_n addr_2 and_addr_0_addr_1_addr_2_n vdd vss gc_nor3
+Xnand_15 and_addr_0_addr_1_addr_2_n and_addr_3_n_re_rdy_n rwl_in_3 vdd vss gc_nand2
+Xinv_16 addr_2 addr_2_n vdd vss gc_inv
+Xnor3_17 addr_0 addr_1 addr_2_n and_addr_0_n_addr_1_n_addr_2 vdd vss gc_nor3
+Xnand_18 and_addr_0_n_addr_1_n_addr_2 and_addr_3_n_we write_n_4 vdd vss gc_nand2
+Xinv_19 write_n_4 wwl_in_4 vdd vss gc_inv
+Xnor3_20 addr_0_n addr_1 addr_2_n and_addr_0_addr_1_n_addr_2 vdd vss gc_nor3
+Xnand_21 and_addr_0_addr_1_n_addr_2 and_addr_3_n_re_rdy_n rwl_in_5 vdd vss gc_nand2
+Xnor3_22 addr_0 addr_1_n addr_2_n and_addr_0_n_addr_1_addr_2 vdd vss gc_nor3
+Xnand_23 and_addr_0_n_addr_1_addr_2 and_addr_3_n_we write_n_6 vdd vss gc_nand2
+Xinv_24 write_n_6 wwl_in_6 vdd vss gc_inv
+Xnor3_25 addr_0_n addr_1_n addr_2_n and_addr_0_addr_1_addr_2 vdd vss gc_nor3
+Xnand_26 and_addr_0_addr_1_addr_2 and_addr_3_n_re_rdy_n rwl_in_7 vdd vss gc_nand2
+Xinv_27 addr_3 addr_3_n vdd vss gc_inv
+Xnor2_28 addr_3_n we_n and_addr_3_we vdd vss gc_nor2
+Xnand_29 and_addr_0_n_addr_1_n_addr_2_n and_addr_3_we write_n_8 vdd vss gc_nand2
+Xinv_30 write_n_8 wwl_in_8 vdd vss gc_inv
+Xnor3_31 addr_3_n re_n rdy and_addr_3_re_rdy_n vdd vss gc_nor3
+Xnand_32 and_addr_0_addr_1_n_addr_2_n and_addr_3_re_rdy_n rwl_in_9 vdd vss gc_nand2
+Xnand_33 and_addr_0_n_addr_1_addr_2_n and_addr_3_we write_n_10 vdd vss gc_nand2
+Xinv_34 write_n_10 wwl_in_10 vdd vss gc_inv
+Xnand_35 and_addr_0_addr_1_addr_2_n and_addr_3_re_rdy_n rwl_in_11 vdd vss gc_nand2
+Xnand_36 and_addr_0_n_addr_1_n_addr_2 and_addr_3_we write_n_12 vdd vss gc_nand2
+Xinv_37 write_n_12 wwl_in_12 vdd vss gc_inv
+Xnand_38 and_addr_0_addr_1_n_addr_2 and_addr_3_re_rdy_n rwl_in_13 vdd vss gc_nand2
+Xnand_39 and_addr_0_n_addr_1_addr_2 and_addr_3_we write_n_14 vdd vss gc_nand2
+Xinv_40 write_n_14 wwl_in_14 vdd vss gc_inv
+Xnand_41 and_addr_0_addr_1_addr_2 and_addr_3_re_rdy_n rwl_in_15 vdd vss gc_nand2
+.ends
+
+.subckt tt_um_bh_gc_macro addr_0 addr_1 addr_2 addr_3 we re din_0 din_1 din_2 din_3 din_4 din_5 din_6 din_7 din_8 din_9 din_10 din_11 din_12 din_13 din_14 din_15 din_16 din_17 din_18 din_19 din_20 din_21 din_22 din_23 din_24 din_25 din_26 din_27 din_28 din_29 din_30 din_31 din_32 din_33 din_34 din_35 din_36 din_37 din_38 din_39 din_40 din_41 din_42 din_43 din_44 din_45 din_46 din_47 din_48 din_49 din_50 din_51 din_52 din_53 din_54 din_55 dout_0 dout_1 dout_2 dout_3 dout_4 dout_5 dout_6 dout_7 dout_8 dout_9 dout_10 dout_11 dout_12 dout_13 dout_14 dout_15 dout_16 dout_17 dout_18 dout_19 dout_20 dout_21 dout_22 dout_23 dout_24 dout_25 dout_26 dout_27 dout_28 dout_29 dout_30 dout_31 dout_32 dout_33 dout_34 dout_35 dout_36 dout_37 dout_38 dout_39 dout_40 dout_41 dout_42 dout_43 dout_44 dout_45 dout_46 dout_47 dout_48 dout_49 dout_50 dout_51 dout_52 dout_53 dout_54 dout_55 rdy pch_0 pch_1 pch_2 pch_3 pch_4 pch_5 pch_6 pch_7 pch_8 vdd vss vnw
+Xarray wwl_0 wwl_1 wwl_2 wwl_3 wwl_4 wwl_5 wwl_6 wwl_7 wwl_8 wwl_9 wwl_10 wwl_11 wwl_12 wwl_13 wwl_14 wwl_15 rwl_0 rwl_1 rwl_2 rwl_3 rwl_4 rwl_5 rwl_6 rwl_7 rwl_8 rwl_9 rwl_10 rwl_11 rwl_12 rwl_13 rwl_14 rwl_15 wbl_0 wbl_1 wbl_2 wbl_3 wbl_4 wbl_5 wbl_6 wbl_7 wbl_8 wbl_9 wbl_10 wbl_11 wbl_12 wbl_13 wbl_14 wbl_15 wbl_16 wbl_17 wbl_18 wbl_19 wbl_20 wbl_21 wbl_22 wbl_23 wbl_24 wbl_25 wbl_26 wbl_27 wbl_28 wbl_29 wbl_30 wbl_31 wbl_32 wbl_33 wbl_34 wbl_35 wbl_36 wbl_37 wbl_38 wbl_39 wbl_40 wbl_41 wbl_42 wbl_43 wbl_44 wbl_45 wbl_46 wbl_47 wbl_48 wbl_49 wbl_50 wbl_51 wbl_52 wbl_53 wbl_54 wbl_55 rbl_0 rbl_1 rbl_2 rbl_3 rbl_4 rbl_5 rbl_6 rbl_7 rbl_8 rbl_9 rbl_10 rbl_11 rbl_12 rbl_13 rbl_14 rbl_15 rbl_16 rbl_17 rbl_18 rbl_19 rbl_20 rbl_21 rbl_22 rbl_23 rbl_24 rbl_25 rbl_26 rbl_27 rbl_28 rbl_29 rbl_30 rbl_31 rbl_32 rbl_33 rbl_34 rbl_35 rbl_36 rbl_37 rbl_38 rbl_39 rbl_40 rbl_41 rbl_42 rbl_43 rbl_44 rbl_45 rbl_46 rbl_47 rbl_48 rbl_49 rbl_50 rbl_51 rbl_52 rbl_53 rbl_54 rbl_55 wbl_rep rbl_rep vss vnw gc_array_16x56_rep_ws_st_rim_wm8
+* address decoder: addr/we/re -> per-row wwl_in/rwl_in, split the way
+* the array actually lands word lines (one per row on each side)
+Xdecoder_left addr_0 addr_1 addr_2 addr_3 we re rdy rwl_in_0 wwl_in_1 rwl_in_2 wwl_in_3 rwl_in_4 wwl_in_5 rwl_in_6 wwl_in_7 rwl_in_8 wwl_in_9 rwl_in_10 wwl_in_11 rwl_in_12 wwl_in_13 rwl_in_14 wwl_in_15 vdd vss gc_row_decoder_left
+Xdecoder_right addr_0 addr_1 addr_2 addr_3 we re rdy wwl_in_0 rwl_in_1 wwl_in_2 rwl_in_3 wwl_in_4 rwl_in_5 wwl_in_6 rwl_in_7 wwl_in_8 rwl_in_9 wwl_in_10 rwl_in_11 wwl_in_12 rwl_in_13 wwl_in_14 rwl_in_15 vdd vss gc_row_decoder_right
+* word-line drivers (inverting; landed from alternating sides)
+Xwwl_drv_0 wwl_in_0 wwl_0 vdd vss gc_inv_drv
+Xrwl_drv_0 rwl_in_0 rwl_0 vdd vss gc_inv_drv
+Xwwl_drv_1 wwl_in_1 wwl_1 vdd vss gc_inv_drv
+Xrwl_drv_1 rwl_in_1 rwl_1 vdd vss gc_inv_drv
+Xwwl_drv_2 wwl_in_2 wwl_2 vdd vss gc_inv_drv
+Xrwl_drv_2 rwl_in_2 rwl_2 vdd vss gc_inv_drv
+Xwwl_drv_3 wwl_in_3 wwl_3 vdd vss gc_inv_drv
+Xrwl_drv_3 rwl_in_3 rwl_3 vdd vss gc_inv_drv
+Xwwl_drv_4 wwl_in_4 wwl_4 vdd vss gc_inv_drv
+Xrwl_drv_4 rwl_in_4 rwl_4 vdd vss gc_inv_drv
+Xwwl_drv_5 wwl_in_5 wwl_5 vdd vss gc_inv_drv
+Xrwl_drv_5 rwl_in_5 rwl_5 vdd vss gc_inv_drv
+Xwwl_drv_6 wwl_in_6 wwl_6 vdd vss gc_inv_drv
+Xrwl_drv_6 rwl_in_6 rwl_6 vdd vss gc_inv_drv
+Xwwl_drv_7 wwl_in_7 wwl_7 vdd vss gc_inv_drv
+Xrwl_drv_7 rwl_in_7 rwl_7 vdd vss gc_inv_drv
+Xwwl_drv_8 wwl_in_8 wwl_8 vdd vss gc_inv_drv
+Xrwl_drv_8 rwl_in_8 rwl_8 vdd vss gc_inv_drv
+Xwwl_drv_9 wwl_in_9 wwl_9 vdd vss gc_inv_drv
+Xrwl_drv_9 rwl_in_9 rwl_9 vdd vss gc_inv_drv
+Xwwl_drv_10 wwl_in_10 wwl_10 vdd vss gc_inv_drv
+Xrwl_drv_10 rwl_in_10 rwl_10 vdd vss gc_inv_drv
+Xwwl_drv_11 wwl_in_11 wwl_11 vdd vss gc_inv_drv
+Xrwl_drv_11 rwl_in_11 rwl_11 vdd vss gc_inv_drv
+Xwwl_drv_12 wwl_in_12 wwl_12 vdd vss gc_inv_drv
+Xrwl_drv_12 rwl_in_12 rwl_12 vdd vss gc_inv_drv
+Xwwl_drv_13 wwl_in_13 wwl_13 vdd vss gc_inv_drv
+Xrwl_drv_13 rwl_in_13 rwl_13 vdd vss gc_inv_drv
+Xwwl_drv_14 wwl_in_14 wwl_14 vdd vss gc_inv_drv
+Xrwl_drv_14 rwl_in_14 rwl_14 vdd vss gc_inv_drv
+Xwwl_drv_15 wwl_in_15 wwl_15 vdd vss gc_inv_drv
+Xrwl_drv_15 rwl_in_15 rwl_15 vdd vss gc_inv_drv
+* column circuits
+Xpre_0 rbl_0 pch_0 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_0 rbl_0 dout_0 vdd vss gc_inv
+Xwpa_0 wbl_0 din_0 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_0 wbl_0 rbl_0 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_0 wbl_0 din_0 wmid_0 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_0 wmid_0 rbl_0 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_1 rbl_1 pch_0 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_1 rbl_1 dout_1 vdd vss gc_inv
+Xwpa_1 wbl_1 din_1 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_1 wbl_1 rbl_1 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_1 wbl_1 din_1 wmid_1 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_1 wmid_1 rbl_1 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_2 rbl_2 pch_0 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_2 rbl_2 dout_2 vdd vss gc_inv
+Xwpa_2 wbl_2 din_2 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_2 wbl_2 rbl_2 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_2 wbl_2 din_2 wmid_2 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_2 wmid_2 rbl_2 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_3 rbl_3 pch_0 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_3 rbl_3 dout_3 vdd vss gc_inv
+Xwpa_3 wbl_3 din_3 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_3 wbl_3 rbl_3 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_3 wbl_3 din_3 wmid_3 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_3 wmid_3 rbl_3 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_4 rbl_4 pch_1 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_4 rbl_4 dout_4 vdd vss gc_inv
+Xwpa_4 wbl_4 din_4 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_4 wbl_4 rbl_4 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_4 wbl_4 din_4 wmid_4 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_4 wmid_4 rbl_4 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_5 rbl_5 pch_1 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_5 rbl_5 dout_5 vdd vss gc_inv
+Xwpa_5 wbl_5 din_5 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_5 wbl_5 rbl_5 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_5 wbl_5 din_5 wmid_5 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_5 wmid_5 rbl_5 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_6 rbl_6 pch_1 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_6 rbl_6 dout_6 vdd vss gc_inv
+Xwpa_6 wbl_6 din_6 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_6 wbl_6 rbl_6 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_6 wbl_6 din_6 wmid_6 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_6 wmid_6 rbl_6 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_7 rbl_7 pch_1 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_7 rbl_7 dout_7 vdd vss gc_inv
+Xwpa_7 wbl_7 din_7 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_7 wbl_7 rbl_7 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_7 wbl_7 din_7 wmid_7 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_7 wmid_7 rbl_7 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_8 rbl_8 pch_1 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_8 rbl_8 dout_8 vdd vss gc_inv
+Xwpa_8 wbl_8 din_8 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_8 wbl_8 rbl_8 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_8 wbl_8 din_8 wmid_8 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_8 wmid_8 rbl_8 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_9 rbl_9 pch_1 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_9 rbl_9 dout_9 vdd vss gc_inv
+Xwpa_9 wbl_9 din_9 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_9 wbl_9 rbl_9 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_9 wbl_9 din_9 wmid_9 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_9 wmid_9 rbl_9 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_10 rbl_10 pch_1 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_10 rbl_10 dout_10 vdd vss gc_inv
+Xwpa_10 wbl_10 din_10 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_10 wbl_10 rbl_10 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_10 wbl_10 din_10 wmid_10 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_10 wmid_10 rbl_10 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_11 rbl_11 pch_1 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_11 rbl_11 dout_11 vdd vss gc_inv
+Xwpa_11 wbl_11 din_11 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_11 wbl_11 rbl_11 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_11 wbl_11 din_11 wmid_11 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_11 wmid_11 rbl_11 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_12 rbl_12 pch_2 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_12 rbl_12 dout_12 vdd vss gc_inv
+Xwpa_12 wbl_12 din_12 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_12 wbl_12 rbl_12 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_12 wbl_12 din_12 wmid_12 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_12 wmid_12 rbl_12 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_13 rbl_13 pch_2 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_13 rbl_13 dout_13 vdd vss gc_inv
+Xwpa_13 wbl_13 din_13 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_13 wbl_13 rbl_13 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_13 wbl_13 din_13 wmid_13 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_13 wmid_13 rbl_13 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_14 rbl_14 pch_2 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_14 rbl_14 dout_14 vdd vss gc_inv
+Xwpa_14 wbl_14 din_14 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_14 wbl_14 rbl_14 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_14 wbl_14 din_14 wmid_14 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_14 wmid_14 rbl_14 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_15 rbl_15 pch_2 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_15 rbl_15 dout_15 vdd vss gc_inv
+Xwpa_15 wbl_15 din_15 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_15 wbl_15 rbl_15 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_15 wbl_15 din_15 wmid_15 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_15 wmid_15 rbl_15 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_16 rbl_16 pch_2 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_16 rbl_16 dout_16 vdd vss gc_inv
+Xwpa_16 wbl_16 din_16 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_16 wbl_16 rbl_16 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_16 wbl_16 din_16 wmid_16 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_16 wmid_16 rbl_16 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_17 rbl_17 pch_2 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_17 rbl_17 dout_17 vdd vss gc_inv
+Xwpa_17 wbl_17 din_17 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_17 wbl_17 rbl_17 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_17 wbl_17 din_17 wmid_17 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_17 wmid_17 rbl_17 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_18 rbl_18 pch_2 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_18 rbl_18 dout_18 vdd vss gc_inv
+Xwpa_18 wbl_18 din_18 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_18 wbl_18 rbl_18 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_18 wbl_18 din_18 wmid_18 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_18 wmid_18 rbl_18 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_19 rbl_19 pch_2 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_19 rbl_19 dout_19 vdd vss gc_inv
+Xwpa_19 wbl_19 din_19 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_19 wbl_19 rbl_19 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_19 wbl_19 din_19 wmid_19 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_19 wmid_19 rbl_19 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_20 rbl_20 pch_3 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_20 rbl_20 dout_20 vdd vss gc_inv
+Xwpa_20 wbl_20 din_20 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_20 wbl_20 rbl_20 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_20 wbl_20 din_20 wmid_20 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_20 wmid_20 rbl_20 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_21 rbl_21 pch_3 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_21 rbl_21 dout_21 vdd vss gc_inv
+Xwpa_21 wbl_21 din_21 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_21 wbl_21 rbl_21 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_21 wbl_21 din_21 wmid_21 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_21 wmid_21 rbl_21 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_22 rbl_22 pch_3 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_22 rbl_22 dout_22 vdd vss gc_inv
+Xwpa_22 wbl_22 din_22 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_22 wbl_22 rbl_22 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_22 wbl_22 din_22 wmid_22 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_22 wmid_22 rbl_22 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_23 rbl_23 pch_3 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_23 rbl_23 dout_23 vdd vss gc_inv
+Xwpa_23 wbl_23 din_23 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_23 wbl_23 rbl_23 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_23 wbl_23 din_23 wmid_23 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_23 wmid_23 rbl_23 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_24 rbl_24 pch_3 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_24 rbl_24 dout_24 vdd vss gc_inv
+Xwpa_24 wbl_24 din_24 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_24 wbl_24 rbl_24 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_24 wbl_24 din_24 wmid_24 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_24 wmid_24 rbl_24 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_25 rbl_25 pch_3 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_25 rbl_25 dout_25 vdd vss gc_inv
+Xwpa_25 wbl_25 din_25 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_25 wbl_25 rbl_25 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_25 wbl_25 din_25 wmid_25 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_25 wmid_25 rbl_25 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_26 rbl_26 pch_3 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_26 rbl_26 dout_26 vdd vss gc_inv
+Xwpa_26 wbl_26 din_26 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_26 wbl_26 rbl_26 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_26 wbl_26 din_26 wmid_26 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_26 wmid_26 rbl_26 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_27 rbl_27 pch_3 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_27 rbl_27 dout_27 vdd vss gc_inv
+Xwpa_27 wbl_27 din_27 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_27 wbl_27 rbl_27 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_27 wbl_27 din_27 wmid_27 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_27 wmid_27 rbl_27 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_28 rbl_28 pch_4 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_28 rbl_28 dout_28 vdd vss gc_inv
+Xwpa_28 wbl_28 din_28 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_28 wbl_28 rbl_28 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_28 wbl_28 din_28 wmid_28 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_28 wmid_28 rbl_28 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_29 rbl_29 pch_4 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_29 rbl_29 dout_29 vdd vss gc_inv
+Xwpa_29 wbl_29 din_29 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_29 wbl_29 rbl_29 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_29 wbl_29 din_29 wmid_29 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_29 wmid_29 rbl_29 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_30 rbl_30 pch_4 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_30 rbl_30 dout_30 vdd vss gc_inv
+Xwpa_30 wbl_30 din_30 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_30 wbl_30 rbl_30 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_30 wbl_30 din_30 wmid_30 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_30 wmid_30 rbl_30 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_31 rbl_31 pch_4 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_31 rbl_31 dout_31 vdd vss gc_inv
+Xwpa_31 wbl_31 din_31 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_31 wbl_31 rbl_31 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_31 wbl_31 din_31 wmid_31 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_31 wmid_31 rbl_31 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_32 rbl_32 pch_4 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_32 rbl_32 dout_32 vdd vss gc_inv
+Xwpa_32 wbl_32 din_32 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_32 wbl_32 rbl_32 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_32 wbl_32 din_32 wmid_32 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_32 wmid_32 rbl_32 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_33 rbl_33 pch_4 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_33 rbl_33 dout_33 vdd vss gc_inv
+Xwpa_33 wbl_33 din_33 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_33 wbl_33 rbl_33 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_33 wbl_33 din_33 wmid_33 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_33 wmid_33 rbl_33 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_34 rbl_34 pch_4 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_34 rbl_34 dout_34 vdd vss gc_inv
+Xwpa_34 wbl_34 din_34 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_34 wbl_34 rbl_34 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_34 wbl_34 din_34 wmid_34 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_34 wmid_34 rbl_34 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_35 rbl_35 pch_4 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_35 rbl_35 dout_35 vdd vss gc_inv
+Xwpa_35 wbl_35 din_35 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_35 wbl_35 rbl_35 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_35 wbl_35 din_35 wmid_35 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_35 wmid_35 rbl_35 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_36 rbl_36 pch_5 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_36 rbl_36 dout_36 vdd vss gc_inv
+Xwpa_36 wbl_36 din_36 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_36 wbl_36 rbl_36 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_36 wbl_36 din_36 wmid_36 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_36 wmid_36 rbl_36 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_37 rbl_37 pch_5 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_37 rbl_37 dout_37 vdd vss gc_inv
+Xwpa_37 wbl_37 din_37 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_37 wbl_37 rbl_37 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_37 wbl_37 din_37 wmid_37 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_37 wmid_37 rbl_37 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_38 rbl_38 pch_5 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_38 rbl_38 dout_38 vdd vss gc_inv
+Xwpa_38 wbl_38 din_38 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_38 wbl_38 rbl_38 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_38 wbl_38 din_38 wmid_38 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_38 wmid_38 rbl_38 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_39 rbl_39 pch_5 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_39 rbl_39 dout_39 vdd vss gc_inv
+Xwpa_39 wbl_39 din_39 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_39 wbl_39 rbl_39 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_39 wbl_39 din_39 wmid_39 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_39 wmid_39 rbl_39 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_40 rbl_40 pch_5 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_40 rbl_40 dout_40 vdd vss gc_inv
+Xwpa_40 wbl_40 din_40 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_40 wbl_40 rbl_40 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_40 wbl_40 din_40 wmid_40 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_40 wmid_40 rbl_40 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_41 rbl_41 pch_5 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_41 rbl_41 dout_41 vdd vss gc_inv
+Xwpa_41 wbl_41 din_41 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_41 wbl_41 rbl_41 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_41 wbl_41 din_41 wmid_41 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_41 wmid_41 rbl_41 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_42 rbl_42 pch_5 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_42 rbl_42 dout_42 vdd vss gc_inv
+Xwpa_42 wbl_42 din_42 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_42 wbl_42 rbl_42 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_42 wbl_42 din_42 wmid_42 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_42 wmid_42 rbl_42 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_43 rbl_43 pch_5 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_43 rbl_43 dout_43 vdd vss gc_inv
+Xwpa_43 wbl_43 din_43 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_43 wbl_43 rbl_43 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_43 wbl_43 din_43 wmid_43 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_43 wmid_43 rbl_43 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_44 rbl_44 pch_6 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_44 rbl_44 dout_44 vdd vss gc_inv
+Xwpa_44 wbl_44 din_44 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_44 wbl_44 rbl_44 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_44 wbl_44 din_44 wmid_44 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_44 wmid_44 rbl_44 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_45 rbl_45 pch_6 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_45 rbl_45 dout_45 vdd vss gc_inv
+Xwpa_45 wbl_45 din_45 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_45 wbl_45 rbl_45 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_45 wbl_45 din_45 wmid_45 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_45 wmid_45 rbl_45 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_46 rbl_46 pch_6 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_46 rbl_46 dout_46 vdd vss gc_inv
+Xwpa_46 wbl_46 din_46 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_46 wbl_46 rbl_46 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_46 wbl_46 din_46 wmid_46 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_46 wmid_46 rbl_46 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_47 rbl_47 pch_6 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_47 rbl_47 dout_47 vdd vss gc_inv
+Xwpa_47 wbl_47 din_47 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_47 wbl_47 rbl_47 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_47 wbl_47 din_47 wmid_47 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_47 wmid_47 rbl_47 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_48 rbl_48 pch_6 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_48 rbl_48 dout_48 vdd vss gc_inv
+Xwpa_48 wbl_48 din_48 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_48 wbl_48 rbl_48 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_48 wbl_48 din_48 wmid_48 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_48 wmid_48 rbl_48 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_49 rbl_49 pch_6 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_49 rbl_49 dout_49 vdd vss gc_inv
+Xwpa_49 wbl_49 din_49 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_49 wbl_49 rbl_49 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_49 wbl_49 din_49 wmid_49 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_49 wmid_49 rbl_49 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_50 rbl_50 pch_6 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_50 rbl_50 dout_50 vdd vss gc_inv
+Xwpa_50 wbl_50 din_50 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_50 wbl_50 rbl_50 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_50 wbl_50 din_50 wmid_50 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_50 wmid_50 rbl_50 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_51 rbl_51 pch_6 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_51 rbl_51 dout_51 vdd vss gc_inv
+Xwpa_51 wbl_51 din_51 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_51 wbl_51 rbl_51 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_51 wbl_51 din_51 wmid_51 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_51 wmid_51 rbl_51 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_52 rbl_52 pch_7 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_52 rbl_52 dout_52 vdd vss gc_inv
+Xwpa_52 wbl_52 din_52 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_52 wbl_52 rbl_52 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_52 wbl_52 din_52 wmid_52 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_52 wmid_52 rbl_52 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_53 rbl_53 pch_7 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_53 rbl_53 dout_53 vdd vss gc_inv
+Xwpa_53 wbl_53 din_53 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_53 wbl_53 rbl_53 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_53 wbl_53 din_53 wmid_53 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_53 wmid_53 rbl_53 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_54 rbl_54 pch_7 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_54 rbl_54 dout_54 vdd vss gc_inv
+Xwpa_54 wbl_54 din_54 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_54 wbl_54 rbl_54 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_54 wbl_54 din_54 wmid_54 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_54 wmid_54 rbl_54 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xpre_55 rbl_55 pch_7 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_55 rbl_55 dout_55 vdd vss gc_inv
+Xwpa_55 wbl_55 din_55 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_55 wbl_55 rbl_55 vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_55 wbl_55 din_55 wmid_55 vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_55 wmid_55 rbl_55 vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+* replica column: the same slices, but the write driver's input is tied low so
+* wbl_rep (and with it every replica storage node) is held at vdd, and the read
+* buffer is the detector: rdy rises when the replica bit line has discharged
+Xpre_rep rbl_rep pch_8 vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xrd_rep rbl_rep rdy vdd vss gc_inv
+Xwpa_rep wbl_rep vss vdd vdd sky130_fd_pr__pfet_01v8 w=0.64 l=0.15
+Xwpb_rep wbl_rep rbl_rep vdd vdd sky130_fd_pr__pfet_01v8 w=1.28 l=0.15
+Xwna_rep wbl_rep vss wmid_rep vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+Xwnb_rep wmid_rep rbl_rep vss vss sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+.ends

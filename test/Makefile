@@ -6,7 +6,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.v
+PROJECT_SOURCES = project.v tt_um_bh_gc_macro_ctrl.v
 
 ifneq ($(GATES),yes)
 
@@ -35,6 +35,7 @@ endif
 COMPILE_ARGS 		+= -I$(SRC_DIR)
 
 # Include the testbench sources:
+VERILOG_SOURCES += $(PWD)/tt_um_bh_gc_macro_model.v
 VERILOG_SOURCES += $(PWD)/tb.v
 TOPLEVEL = tb
 

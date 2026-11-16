@@ -13,7 +13,7 @@
 
   "//": "PL_TARGET_DENSITY_PCT - You can increase this if Global Placement fails with error GPL-0302.",
   "//": "Users have reported that values up to 80 worked well for them.",
-  "PL_TARGET_DENSITY_PCT": 60,
+  "PL_TARGET_DENSITY_PCT": 70,
 
   "//": "CLOCK_PERIOD - Increase this in case you are getting setup time violations.",
   "//": "The value is in nanoseconds, so 20ns == 50MHz.",
@@ -70,5 +70,24 @@
   "MAGIC_DEF_LABELS": 0,
 
   "//": "Only export pin area in LEF (without any connected nets)",
-  "MAGIC_WRITE_LEF_PINONLY": 1
+  "MAGIC_WRITE_LEF_PINONLY": 1,
+
+  "//": "gc_compiler (tinytapeout/make_project.py): the gain-cell macro, its power grid,",
+  "//": "the controller's timing constraints and flow settings",
+  "MACROS": {"tt_um_bh_gc_macro": {"gds": ["dir::macro/tt_um_bh_gc_macro.gds"], "lef": ["dir::macro/tt_um_bh_gc_macro.lef"], "nl": ["dir::macro/tt_um_bh_gc_macro.bb.v"], "pnl": ["dir::macro/tt_um_bh_gc_macro.pbb.v"], "spice": ["dir::macro/tt_um_bh_gc_macro.spice"], "lib": {"*_tt_025C_1v80": ["dir::macro/tt_um_bh_gc_macro_tt.lib"], "*_ss_100C_1v60": ["dir::macro/tt_um_bh_gc_macro_ss.lib"], "*_ff_n40C_1v95": ["dir::macro/tt_um_bh_gc_macro_ff.lib"]}, "instances": {"macro": {"location": [5.06, 2.72], "orientation": "S"}}}},
+  "PDN_MACRO_CONNECTIONS": ["macro VPWR VGND vdd vss", "macro VPWR VGND vnw vss"],
+  "PDN_CFG": "dir::pdn.tcl",
+  "PDN_VOFFSET": 5.98,
+  "PDN_VSPACING": 17.835,
+  "PDN_VWIDTH": 1.6,
+  "FP_MACRO_HORIZONTAL_HALO": 2.76,
+  "FP_MACRO_VERTICAL_HALO": 2.0,
+  "PNR_SDC_FILE": "dir::tt.sdc",
+  "SIGNOFF_SDC_FILE": "dir::tt.sdc",
+  "MAGIC_EXT_USE_GDS": true,
+  "LVS_INCLUDE_MARCO_NETLISTS": true,
+  "DESIGN_REPAIR_MAX_CAP_PCT": 50,
+  "DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+  "CTS_ROOT_BUFFER": "sky130_fd_sc_hd__clkbuf_4",
+  "SYNTH_EXCLUDED_CELL_FILE": "dir::synth_exclude.cells"
 }

@@ -1,0 +1,728 @@
+library (tt_um_bh_gc_macro_ss) {
+  delay_model : table_lookup;
+  time_unit : "1ns";
+  voltage_unit : "1V";
+  current_unit : "1mA";
+  capacitive_load_unit (1, pf);
+  pulling_resistance_unit : "1kohm";
+  leakage_power_unit : "1nW";
+  nom_voltage : 1.6;
+  nom_temperature : 100;
+  nom_process : 1;
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 20;
+  slew_lower_threshold_pct_fall : 20;
+  slew_upper_threshold_pct_rise : 80;
+  slew_upper_threshold_pct_fall : 80;
+  voltage_map (VDD, 1.6);
+  voltage_map (VSS, 0.0);
+  voltage_map (VNW, 1.6);
+  cell (tt_um_bh_gc_macro) {
+    area : 11662.765;
+    interface_timing : true;
+    pg_pin (vdd) { pg_type : primary_power; voltage_name : "VDD"; }
+    pg_pin (vss) { pg_type : primary_ground; voltage_name : "VSS"; }
+    pg_pin (vnw) { pg_type : primary_power; voltage_name : "VNW"; }
+    pin (addr_0) { direction : input; capacitance : 0.0659; }
+    pin (addr_1) { direction : input; capacitance : 0.08396; }
+    pin (addr_2) { direction : input; capacitance : 0.08271; }
+    pin (addr_3) { direction : input; capacitance : 0.0702; }
+    pin (we) { direction : input; capacitance : 0.0493; }
+    pin (re) { direction : input; capacitance : 0.0481; }
+    pin (din_0) { direction : input; capacitance : 0.00454; }
+    pin (din_1) { direction : input; capacitance : 0.0044; }
+    pin (din_2) { direction : input; capacitance : 0.00419; }
+    pin (din_3) { direction : input; capacitance : 0.00356; }
+    pin (din_4) { direction : input; capacitance : 0.00466; }
+    pin (din_5) { direction : input; capacitance : 0.0047; }
+    pin (din_6) { direction : input; capacitance : 0.00469; }
+    pin (din_7) { direction : input; capacitance : 0.00466; }
+    pin (din_8) { direction : input; capacitance : 0.00458; }
+    pin (din_9) { direction : input; capacitance : 0.00444; }
+    pin (din_10) { direction : input; capacitance : 0.00421; }
+    pin (din_11) { direction : input; capacitance : 0.00356; }
+    pin (din_12) { direction : input; capacitance : 0.00469; }
+    pin (din_13) { direction : input; capacitance : 0.00471; }
+    pin (din_14) { direction : input; capacitance : 0.0047; }
+    pin (din_15) { direction : input; capacitance : 0.00466; }
+    pin (din_16) { direction : input; capacitance : 0.00458; }
+    pin (din_17) { direction : input; capacitance : 0.00443; }
+    pin (din_18) { direction : input; capacitance : 0.0042; }
+    pin (din_19) { direction : input; capacitance : 0.00355; }
+    pin (din_20) { direction : input; capacitance : 0.00466; }
+    pin (din_21) { direction : input; capacitance : 0.0047; }
+    pin (din_22) { direction : input; capacitance : 0.00469; }
+    pin (din_23) { direction : input; capacitance : 0.00466; }
+    pin (din_24) { direction : input; capacitance : 0.00457; }
+    pin (din_25) { direction : input; capacitance : 0.00443; }
+    pin (din_26) { direction : input; capacitance : 0.0042; }
+    pin (din_27) { direction : input; capacitance : 0.00355; }
+    pin (din_28) { direction : input; capacitance : 0.00466; }
+    pin (din_29) { direction : input; capacitance : 0.0047; }
+    pin (din_30) { direction : input; capacitance : 0.00469; }
+    pin (din_31) { direction : input; capacitance : 0.00466; }
+    pin (din_32) { direction : input; capacitance : 0.00457; }
+    pin (din_33) { direction : input; capacitance : 0.00443; }
+    pin (din_34) { direction : input; capacitance : 0.0042; }
+    pin (din_35) { direction : input; capacitance : 0.00355; }
+    pin (din_36) { direction : input; capacitance : 0.00468; }
+    pin (din_37) { direction : input; capacitance : 0.00478; }
+    pin (din_38) { direction : input; capacitance : 0.00471; }
+    pin (din_39) { direction : input; capacitance : 0.00467; }
+    pin (din_40) { direction : input; capacitance : 0.00458; }
+    pin (din_41) { direction : input; capacitance : 0.00444; }
+    pin (din_42) { direction : input; capacitance : 0.0042; }
+    pin (din_43) { direction : input; capacitance : 0.00355; }
+    pin (din_44) { direction : input; capacitance : 0.00466; }
+    pin (din_45) { direction : input; capacitance : 0.0047; }
+    pin (din_46) { direction : input; capacitance : 0.00469; }
+    pin (din_47) { direction : input; capacitance : 0.00466; }
+    pin (din_48) { direction : input; capacitance : 0.00457; }
+    pin (din_49) { direction : input; capacitance : 0.00443; }
+    pin (din_50) { direction : input; capacitance : 0.00429; }
+    pin (din_51) { direction : input; capacitance : 0.00357; }
+    pin (din_52) { direction : input; capacitance : 0.00445; }
+    pin (din_53) { direction : input; capacitance : 0.00438; }
+    pin (din_54) { direction : input; capacitance : 0.00418; }
+    pin (din_55) { direction : input; capacitance : 0.00388; }
+    pin (dout_0) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_1) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_2) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_3) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_4) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_5) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_6) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_7) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_8) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_9) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_10) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_11) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_12) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_13) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_14) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_15) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_16) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_17) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_18) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_19) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_20) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_21) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_22) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_23) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_24) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_25) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_26) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_27) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_28) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_29) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_30) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_31) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_32) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_33) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_34) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_35) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_36) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_37) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_38) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_39) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_40) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_41) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_42) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_43) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_44) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_45) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_46) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_47) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_48) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_49) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_50) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_51) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_52) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_53) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_54) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (dout_55) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (rdy) {
+      direction : output;
+      timing () {
+        related_pin : "re";
+        timing_type : combinational;
+        cell_rise (scalar) { values ("4.0000"); }
+        cell_fall (scalar) { values ("4.0000"); }
+        rise_transition (scalar) { values ("0.2"); }
+        fall_transition (scalar) { values ("0.2"); }
+      }
+    }
+    pin (pch_0) { direction : input; capacitance : 0.00533; }
+    pin (pch_1) { direction : input; capacitance : 0.0125; }
+    pin (pch_2) { direction : input; capacitance : 0.01262; }
+    pin (pch_3) { direction : input; capacitance : 0.01249; }
+    pin (pch_4) { direction : input; capacitance : 0.01249; }
+    pin (pch_5) { direction : input; capacitance : 0.01253; }
+    pin (pch_6) { direction : input; capacitance : 0.01253; }
+    pin (pch_7) { direction : input; capacitance : 0.00728; }
+    pin (pch_8) { direction : input; capacitance : 0.00323; }
+  }
+}
